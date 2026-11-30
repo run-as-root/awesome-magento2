@@ -344,7 +344,7 @@
         "discovered_at": "2026-10-19T06:27:04Z",
         "full_name": "mago-assistant/mago",
         "description": "Mago: open source AI admin assistant for Magento 2 and Mage-OS",
-        "stars": 23
+        "stars": 25
     },
     "https://github.com/mage-os/module-shopping-feed": {
         "status": "pending",
@@ -359,7 +359,7 @@
         "suggested_yaml": "extensions/infrastructure.yml",
         "discovered_at": "2026-11-16T06:20:08Z",
         "full_name": "MageLens/MageLens",
-        "description": "Docker-based Magento 2 development environment with PHP, JavaScript and HTML/PHTML template coverage from Cypress or Playwright E2E tests. Supports Luma and Hyva.",
-        "stars": 11
+        "description": "Docker-based Magento 2 and Mage-OS development environment. Measure PHP, JavaScript, HTML/PHTML templates and Magento XML configuration with Cypress or Playwright E2E tests. Supports Luma and Hyv\u00e4 CSP.",
+        "stars": 14
     }
 }
