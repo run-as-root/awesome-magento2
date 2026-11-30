@@ -3,3 +3,13 @@
   description: Every Magento / Adobe Commerce patch you need all in one place.
   type: vendor_site
   added: "2018-01-01"
+- name: Payment Script Guard
+  url: https://github.com/meetmage-extensions/magento2-module-payment-script-guard
+  description: PCI DSS 4.0.1 requirements 6.4.3 and 11.6.1 for Magento 2. Inventory and approval of every checkout script, hourly SHA-384 tamper detection and security header monitoring. Luma + Hyvä.
+  type: github_repo
+  added: "2026-11-30"
+- name: Security Health Check
+  url: https://github.com/meetmage-extensions/magento2-module-security-health-check
+  description: Daily check for end-of-life or unpatched Magento and PHP versions, Composer packages with known advisories and admin hardening, with an admin report, weekly email and a CI-friendly CLI.
+  type: github_repo
+  added: "2026-11-30"
