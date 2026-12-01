@@ -9,6 +9,7 @@ use GuzzleHttp\Exception\TransferException;
 final class LivenessAdapter implements EnrichmentAdapter
 {
     private const GRAVEYARD_DAYS = 90;
+    private const BLOCKED_STATUS_CODES = [401, 403, 429];
 
     public function __construct(
         private readonly Client $http,
@@ -52,6 +53,11 @@ final class LivenessAdapter implements EnrichmentAdapter
                 'http_errors'     => false,
             ]);
             $code = $response->getStatusCode();
+            if (in_array($code, self::BLOCKED_STATUS_CODES, true)) {
+                // The host answered but refuses automated clients (Reddit, Cloudflare-fronted
+                // sites). That is not a dead link.
+                return 'ok';
+            }
             return $code >= 200 && $code < 400 ? 'ok' : 'broken';
         } catch (TransferException) {
             return 'broken';

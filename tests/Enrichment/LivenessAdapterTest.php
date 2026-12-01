@@ -22,6 +22,16 @@ final class LivenessAdapterTest extends TestCase
         $this->assertSame('2026-04-20T00:00:00Z', $result->typeData['liveness']['link_status_since']);
     }
 
+    public function test_host_blocking_bots_is_not_a_dead_link(): void
+    {
+        foreach ([401, 403, 429] as $code) {
+            $adapter = $this->build(new Response($code), new \DateTimeImmutable('2026-04-20T00:00:00Z'));
+            $result  = $adapter->enrich($this->entry(), []);
+
+            $this->assertSame('ok', $result->signals['link_status'], "HTTP $code");
+        }
+    }
+
     public function test_404_sets_broken_and_carries_link_status_since_forward(): void
     {
         $now = new \DateTimeImmutable('2026-04-20T00:00:00Z');
