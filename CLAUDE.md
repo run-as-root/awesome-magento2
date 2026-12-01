@@ -15,7 +15,7 @@ php generate.php        # renders content/main.md → README.md
 
 `generate.php` writes `README.md` directly. CI regenerates it on merges to `master`, so in practice you rarely run this by hand — edit `data/` or `content/main.md` and let the workflow publish.
 
-PHP 8.1+ is required (`composer.json`).
+PHP 8.4+ is required (`composer.json`).
 
 ## Content architecture
 

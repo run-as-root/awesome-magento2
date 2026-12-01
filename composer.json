@@ -1,7 +1,7 @@
 {
   "require": {
-    "php": "^8.3",
-    "symfony/yaml": "^6",
+    "php": "^8.4",
+    "symfony/yaml": "^8.2",
     "guzzlehttp/guzzle": "^8"
   },
   "autoload": {
