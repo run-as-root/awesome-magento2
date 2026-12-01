@@ -16,7 +16,7 @@ final class CandidateIssueRenderer
 
         $lines = [self::MARKER, '', '# Magento 2 Discovery Candidates', ''];
         $lines[] = sprintf(
-            '_Weekly scan updated %s. Check a box to auto-open a PR adding the entry to `data/`. Leave unchecked to reject (logged to `state/candidates.log.json`)._',
+            '_Weekly scan updated %s. Check a box to auto-open a PR adding the entry to `data/`. Unchecked candidates stay listed until they are marked `rejected` in `state/candidates.log.json`._',
             $runAt->format('Y-m-d'),
         );
         $lines[] = '';

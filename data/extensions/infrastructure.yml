@@ -33,3 +33,18 @@
   description: "A faster drop in replacement for bin/magento cache:clean with file watcher"
   type: github_repo
   added: "2026-04-20"
+- name: Yireo_Webp2
+  url: https://github.com/yireo/Yireo_Webp2
+  description: Adds WebP image support to Magento 2.
+  type: github_repo
+  added: "2026-04-20"
+- name: Magento Inventory (MSI)
+  url: https://github.com/magento/inventory
+  description: Source of the Multi-Source Inventory modules.
+  type: github_repo
+  added: "2026-05-19"
+- name: Magento-nginx-config
+  url: https://github.com/magenx/Magento-nginx-config
+  description: Optimised Nginx configuration for Magento 2.
+  type: github_repo
+  added: "2026-09-18"

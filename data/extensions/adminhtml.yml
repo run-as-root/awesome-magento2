@@ -103,3 +103,8 @@
   description: Keeps EU VAT rates (plus CH, GB, NO) up to date and creates the matching tax rules; rates changed by hand are kept.
   type: github_repo
   added: "2026-11-25"
+- name: magento2-composer-dashboard
+  url: https://github.com/LBannenberg/magento2-composer-dashboard
+  description: Admin dashboard showing installed Composer packages and available updates.
+  type: github_repo
+  added: "2026-06-24"

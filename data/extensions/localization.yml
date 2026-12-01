@@ -88,3 +88,8 @@
   description: Croatian Language Package.
   type: vendor_site
   added: "2018-01-01"
+- name: module-eu-withdrawal
+  url: https://github.com/mageme/module-eu-withdrawal
+  description: EU withdrawal button (Widerrufsbutton) required by Directive (EU) 2023/2673, with audit trail and confirmation receipt. Hyvä-compatible.
+  type: github_repo
+  added: "2026-06-24"

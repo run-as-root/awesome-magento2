@@ -23,3 +23,23 @@
   description: Blog module for Mage-OS / Magento 2 with posts, categories, tags, authors, scheduled publishing, SEO, RSS, sitemap, 6 widgets, and a full GraphQL API. Luma + Hyvä.
   type: github_repo
   added: "2026-06-24"
+- name: ACP-for-Magento-2
+  url: https://github.com/run-as-root/ACP-for-Magento-2
+  description: Agentic Commerce Protocol integration, with a product feed for AI shopping agents.
+  type: github_repo
+  added: "2026-04-20"
+- name: Mage-OS RMA
+  url: https://github.com/mage-os/module-rma
+  description: Return Merchandise Authorization (RMA) for Mage-OS and Magento Open Source.
+  type: github_repo
+  added: "2026-06-24"
+- name: Mage-OS Shopping Feed
+  url: https://github.com/mage-os/module-shopping-feed
+  description: Product feeds for Google Shopping, Meta, Microsoft, TikTok and Pinterest, with custom mappings, filters and scheduling.
+  type: github_repo
+  added: "2026-12-01"
+- name: Mageplaza SMTP
+  url: https://github.com/mageplaza/magento-2-smtp
+  description: Send transactional emails through a custom SMTP server, with an email log.
+  type: github_repo
+  added: "2026-12-01"

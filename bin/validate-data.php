@@ -18,6 +18,16 @@ foreach ($iterator as $file) {
 $exit = 0;
 foreach ($files as $file) {
     $data      = Yaml::parseFile($file);
+    if (basename($file) === '_triage.yml' && !empty($data)) {
+        // No section renders _triage.yml, so entries left here never reach the README.
+        $exit = 1;
+        echo "✗ $file\n  move these entries into a category file before merging\n";
+        continue;
+    }
+    if (empty($data)) {
+        echo "✓ $file (empty)\n";
+        continue;
+    }
     $validator = new Validator();
     $validator->validate($data, $schema, \JsonSchema\Constraints\Constraint::CHECK_MODE_TYPE_CAST);
     if (!$validator->isValid()) {

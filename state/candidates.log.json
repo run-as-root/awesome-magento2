@@ -179,12 +179,13 @@
         "decided_at": "2026-06-24T08:17:56Z"
     },
     "https://github.com/mageplaza/magento-2-smtp": {
-        "status": "pending",
+        "status": "accepted",
         "suggested_yaml": "extensions/_triage.yml",
         "discovered_at": "2026-05-25T07:41:02Z",
         "full_name": "mageplaza/magento-2-smtp",
         "description": "Magento 2 SMTP Extension helps the owner of store simply install SMTP (Simple Mail Transfer Protocol) server which transmits the messages into codes or numbers.",
-        "stars": 304
+        "stars": 304,
+        "decided_at": "2026-12-01T13:29:14Z"
     },
     "https://github.com/graycoreio/magento2-devcontainer": {
         "status": "accepted",
@@ -196,12 +197,13 @@
         "decided_at": "2026-06-24T08:17:56Z"
     },
     "https://github.com/magebitcom/magento2-mcp-module": {
-        "status": "pending",
+        "status": "accepted",
         "suggested_yaml": "extensions/_triage.yml",
         "discovered_at": "2026-06-01T07:53:27Z",
         "full_name": "magebitcom/magento2-mcp-module",
         "description": "Extensible MCP module for Magento2 - Interact with your store through any MCP-compatible AI agent",
-        "stars": 25
+        "stars": 25,
+        "decided_at": "2026-12-01T13:29:14Z"
     },
     "https://github.com/walkwizus/magento2-module-meilisearch": {
         "status": "accepted",
@@ -307,12 +309,13 @@
         "stars": 23
     },
     "https://github.com/SamJUK/m2-meta-security-patches": {
-        "status": "pending",
+        "status": "accepted",
         "suggested_yaml": "extensions/security.yml",
         "discovered_at": "2026-09-14T06:27:22Z",
         "full_name": "SamJUK/m2-meta-security-patches",
         "description": "Composer meta-package that automatically applies critical and isolated security patches for Magento 2 / Adobe Commerce, released by Adobe",
-        "stars": 26
+        "stars": 26,
+        "decided_at": "2026-12-01T13:29:14Z"
     },
     "https://github.com/angeo-dev/module-llms-txt": {
         "status": "pending",
@@ -331,12 +334,13 @@
         "stars": 173
     },
     "https://github.com/scandiweb/satoshi-hyva": {
-        "status": "pending",
+        "status": "accepted",
         "suggested_yaml": "extensions/pwa.yml",
         "discovered_at": "2026-09-21T06:27:33Z",
         "full_name": "scandiweb/satoshi-hyva",
         "description": "Satoshi for Hyv\u00e4 is the first original & open-source theme built on top of Hyva frontend.",
-        "stars": 292
+        "stars": 292,
+        "decided_at": "2026-12-01T13:29:14Z"
     },
     "https://github.com/mago-assistant/mago": {
         "status": "pending",
@@ -347,12 +351,13 @@
         "stars": 25
     },
     "https://github.com/mage-os/module-shopping-feed": {
-        "status": "pending",
+        "status": "accepted",
         "suggested_yaml": "extensions/_triage.yml",
         "discovered_at": "2026-11-02T06:17:26Z",
         "full_name": "mage-os/module-shopping-feed",
         "description": "Product feed generation for Mage-OS and Magento Open Source. Includes Google Shopping, Local Inventory, Promotions, Meta, Microsoft, TikTok, and Pinterest presets, custom mappings, filters, scheduling, FTP/SFTP delivery, and an optional migration companion for Rocket Shopping Feeds.",
-        "stars": 16
+        "stars": 16,
+        "decided_at": "2026-12-01T13:29:14Z"
     },
     "https://github.com/MageLens/MageLens": {
         "status": "pending",

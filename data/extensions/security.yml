@@ -3,3 +3,8 @@
   description: Every Magento / Adobe Commerce patch you need all in one place.
   type: vendor_site
   added: "2018-01-01"
+- name: m2-meta-security-patches
+  url: https://github.com/SamJUK/m2-meta-security-patches
+  description: Composer meta-package that applies the critical and isolated security patches Adobe releases.
+  type: github_repo
+  added: "2026-12-01"

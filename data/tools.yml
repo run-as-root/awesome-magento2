@@ -138,3 +138,8 @@
   description: Go CLI for Docker-based Magento 2 development environments — several projects side by side, database import/export, Xdebug, Varnish, snapshots and sync with a remote dev site.
   type: github_repo
   added: "2026-10-13"
+- name: magento2-devcontainer
+  url: https://github.com/graycoreio/magento2-devcontainer
+  description: Devcontainer for Magento 2 development.
+  type: github_repo
+  added: "2026-06-24"

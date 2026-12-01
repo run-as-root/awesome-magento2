@@ -3,3 +3,8 @@
   description: Q&A forum for Magento developers.
   type: vendor_site
   added: "2018-01-01"
+- name: Mage-OS
+  url: https://github.com/mage-os/mageos-magento2
+  description: Independent, community-driven distribution of Magento Open Source.
+  type: github_repo
+  added: "2026-04-20"
