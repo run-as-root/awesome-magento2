@@ -30,6 +30,6 @@
   added: "2026-05-19"
 - name: magento2-catalog-infinite-scroll
   url: https://github.com/CoullWorks/magento2-catalog-infinite-scroll
-  description: AJAX infinite scroll and load-more for any product list (category, search, Page Builder, CMS and widget lists), with masonry layouts and self-hosted libraries. MIT.
+  description: AJAX infinite scroll and load-more for any product list (category, search, Page Builder, CMS and widget lists), with masonry layouts.
   type: github_repo
   added: "2026-10-08"
