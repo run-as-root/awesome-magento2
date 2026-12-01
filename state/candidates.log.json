@@ -135,12 +135,13 @@
         "decided_at": "2026-05-11T14:04:49Z"
     },
     "https://github.com/RubenJ01/magento2-module-log-viewer": {
-        "status": "pending",
+        "status": "rejected",
         "suggested_yaml": "extensions/adminhtml.yml",
         "discovered_at": "2026-04-27T06:59:25Z",
         "full_name": "RubenJ01/magento2-module-log-viewer",
         "description": "Manage Magento 2 logs in the backend",
-        "stars": 12
+        "stars": 12,
+        "decided_at": "2026-12-01T16:00:00Z"
     },
     "https://github.com/run-as-root/magento-2-seeder": {
         "status": "accepted",
@@ -224,12 +225,13 @@
         "decided_at": "2026-06-24T08:17:56Z"
     },
     "https://github.com/ddtcorex/govard": {
-        "status": "pending",
+        "status": "accepted",
         "suggested_yaml": "extensions/infrastructure.yml",
         "discovered_at": "2026-06-08T07:49:40Z",
         "full_name": "ddtcorex/govard",
         "description": "Go-based local development orchestrator for Magento, Laravel, Symfony, Next.js, WordPress, and more. Docker stacks, SSL, Xdebug, and a desktop dashboard.",
-        "stars": 12
+        "stars": 12,
+        "decided_at": "2026-12-01T16:00:00Z"
     },
     "https://github.com/mage-os-lab/module-blog": {
         "status": "accepted",
@@ -250,12 +252,13 @@
         "decided_at": "2026-06-24T08:17:28Z"
     },
     "https://github.com/angeo-dev/module-aeo-audit": {
-        "status": "pending",
+        "status": "rejected",
         "suggested_yaml": "extensions/adminhtml.yml",
         "discovered_at": "2026-06-22T08:14:40Z",
         "full_name": "angeo-dev/module-aeo-audit",
         "description": "Audit whether your Magento 2 store is visible to ChatGPT, Gemini & Perplexity. One CLI command scores every core AEO signal \u2014 robots.txt bot access, llms.txt/llms.jsonl, Product & FAQ schema, sitemap, AI product feed, OG tags, canonical \u2014 0\u2013100 with exact fix commands. Score-trend dashboard, admin UI, cron, --fail-on CI gate. Free, MIT.",
-        "stars": 11
+        "stars": 11,
+        "decided_at": "2026-12-01T16:00:00Z"
     },
     "https://github.com/run-as-root/Typesense-Magento-2": {
         "status": "accepted",
@@ -285,28 +288,31 @@
         "decided_at": "2026-09-18T08:15:36Z"
     },
     "https://github.com/MagePsycho/awesome-magento-ai": {
-        "status": "pending",
+        "status": "accepted",
         "suggested_yaml": "extensions/development-utilities.yml",
         "discovered_at": "2026-08-17T06:13:39Z",
         "full_name": "MagePsycho/awesome-magento-ai",
         "description": "Curated list of AI tools for Magento 2, Adobe Commerce & Mage-OS \u2014 agent skills, MCP servers, modules, CLIs, starter kits",
-        "stars": 18
+        "stars": 18,
+        "decided_at": "2026-12-01T16:00:00Z"
     },
     "https://github.com/marsbos/flynt.js": {
-        "status": "pending",
+        "status": "rejected",
         "suggested_yaml": "extensions/pwa.yml",
         "discovered_at": "2026-08-24T06:16:17Z",
         "full_name": "marsbos/flynt.js",
         "description": "JS ultra-lightweight reactive micro-engine for MPA's",
-        "stars": 11
+        "stars": 11,
+        "decided_at": "2026-12-01T16:00:00Z"
     },
     "https://github.com/disrex-group/stylesmuggler-mitigation": {
-        "status": "pending",
+        "status": "rejected",
         "suggested_yaml": "extensions/development-utilities.yml",
         "discovered_at": "2026-09-07T06:26:33Z",
         "full_name": "disrex-group/stylesmuggler-mitigation",
         "description": "Emergency mitigation for StyleSmuggler, the unpatched Magento/Adobe Commerce RCE (Sansec, 2026-09-05). Web-server rules + CLI guard + compromise scanner.",
-        "stars": 23
+        "stars": 23,
+        "decided_at": "2026-12-01T16:00:00Z"
     },
     "https://github.com/SamJUK/m2-meta-security-patches": {
         "status": "accepted",
@@ -318,20 +324,22 @@
         "decided_at": "2026-12-01T13:29:14Z"
     },
     "https://github.com/angeo-dev/module-llms-txt": {
-        "status": "pending",
+        "status": "accepted",
         "suggested_yaml": "extensions/cms.yml",
         "discovered_at": "2026-09-14T06:27:22Z",
         "full_name": "angeo-dev/module-llms-txt",
         "description": "Make your Magento 2 catalog readable to AI. Generates spec-compliant llms.txt, llms-full.txt, llms.jsonl and on-the-fly Markdown page mirrors so ChatGPT, Claude, Gemini & Perplexity can ingest your store efficiently. Multi-store, Page Builder-aware, large-catalog safe. CLI, cron, admin. Free & MIT.",
-        "stars": 18
+        "stars": 18,
+        "decided_at": "2026-12-01T16:00:00Z"
     },
     "https://github.com/vuestorefront/magento2": {
-        "status": "pending",
+        "status": "rejected",
         "suggested_yaml": "extensions/pwa.yml",
         "discovered_at": "2026-09-21T06:27:33Z",
         "full_name": "vuestorefront/magento2",
         "description": "Vue Storefront 2 integration for Magento 2",
-        "stars": 173
+        "stars": 173,
+        "decided_at": "2026-12-01T16:00:00Z"
     },
     "https://github.com/scandiweb/satoshi-hyva": {
         "status": "accepted",
@@ -343,12 +351,13 @@
         "decided_at": "2026-12-01T13:29:14Z"
     },
     "https://github.com/mago-assistant/mago": {
-        "status": "pending",
+        "status": "accepted",
         "suggested_yaml": "extensions/adminhtml.yml",
         "discovered_at": "2026-10-19T06:27:04Z",
         "full_name": "mago-assistant/mago",
         "description": "Mago: open source AI admin assistant for Magento 2 and Mage-OS",
-        "stars": 25
+        "stars": 25,
+        "decided_at": "2026-12-01T16:00:00Z"
     },
     "https://github.com/mage-os/module-shopping-feed": {
         "status": "accepted",
@@ -360,11 +369,12 @@
         "decided_at": "2026-12-01T13:29:14Z"
     },
     "https://github.com/MageLens/MageLens": {
-        "status": "pending",
+        "status": "rejected",
         "suggested_yaml": "extensions/infrastructure.yml",
         "discovered_at": "2026-11-16T06:20:08Z",
         "full_name": "MageLens/MageLens",
         "description": "Docker-based Magento 2 and Mage-OS development environment. Measure PHP, JavaScript, HTML/PHTML templates and Magento XML configuration with Cypress or Playwright E2E tests. Supports Luma and Hyv\u00e4 CSP.",
-        "stars": 14
+        "stars": 14,
+        "decided_at": "2026-12-01T16:00:00Z"
     }
 }

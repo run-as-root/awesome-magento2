@@ -108,3 +108,8 @@
   description: Admin dashboard showing installed Composer packages and available updates.
   type: github_repo
   added: "2026-06-24"
+- name: Mago
+  url: https://github.com/mago-assistant/mago
+  description: AI admin assistant that answers questions about the store and changes settings after confirmation.
+  type: github_repo
+  added: "2026-12-01"

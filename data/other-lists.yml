@@ -13,3 +13,8 @@
   description: An awesome Magento list with mixed M1 and M2 content by sunel.
   type: github_repo
   added: "2018-01-01"
+- name: Awesome Magento AI
+  url: https://github.com/MagePsycho/awesome-magento-ai
+  description: A curated list of AI tools for Magento 2, Adobe Commerce and Mage-OS.
+  type: github_repo
+  added: "2026-12-01"

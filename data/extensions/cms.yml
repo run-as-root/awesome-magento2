@@ -33,3 +33,8 @@
   description: AJAX infinite scroll and load-more for any product list (category, search, Page Builder, CMS and widget lists), with masonry layouts.
   type: github_repo
   added: "2026-10-08"
+- name: Angeo LLMs.txt
+  url: https://github.com/angeo-dev/module-llms-txt
+  description: Generates llms.txt, llms-full.txt and JSONL files so AI crawlers can read the catalog.
+  type: github_repo
+  added: "2026-12-01"

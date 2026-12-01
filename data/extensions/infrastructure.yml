@@ -48,3 +48,8 @@
   description: Optimised Nginx configuration for Magento 2.
   type: github_repo
   added: "2026-09-18"
+- name: Govard
+  url: https://github.com/ddtcorex/govard
+  description: Go-based local development orchestrator with Docker stacks, local HTTPS and first-class Magento support.
+  type: github_repo
+  added: "2026-12-01"
