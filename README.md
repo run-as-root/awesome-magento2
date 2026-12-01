@@ -22,7 +22,7 @@
 
 > A curated list of awesome Magento 2 Extensions & Resources.
 
-> Tracking **231** projects · **71** actively maintained · **11** 🔥 hot · **50** 🪦 on the graveyard shelf.
+> Tracking **232** projects · **71** actively maintained · **11** 🔥 hot · **50** 🪦 on the graveyard shelf.
 
 - [What is an awesome list?](https://github.com/sindresorhus/awesome/blob/master/awesome.md)
 - [Contribution guide](contributing.md) [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](https://github.com/DavidLambauer/awesome-magento2/issues)
@@ -286,6 +286,7 @@ The storefront of Magento 2 can be styled in numerous ways:
 - [PageNotFound](https://github.com/experius/Magento-2-Module-PageNotFound) - Saves upcoming 404s in your database with the possibility to create a redirect.
 - [Reset UI Bookmarks](https://github.com/magenizr/Magenizr_ResetUiBookmarks) - Allows admin users to reset their own UI bookmarks such as filter state, column positions and applied sorting (e.g. Sales > Orders).
 - [Product Links Navigator](https://github.com/elninotech/ElNino_ProductLinksNavigator) - Enhances admin product-to-product navigation. Adds direct frontend/backend links to products in grids and modals, and a "Parent Products" tab.
+- [EU Tax Rate Sync](https://github.com/storetown-media/stm-magento-2-eu-tax-rate-sync) - Keeps EU VAT rates (plus CH, GB, NO) up to date and creates the matching tax rules; rates changed by hand are kept.
 
 <details>
 <summary>🪦 Graveyard — projects no longer recommended</summary>
