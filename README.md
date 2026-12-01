@@ -22,7 +22,7 @@
 
 > A curated list of awesome Magento 2 Extensions & Resources.
 
-> Tracking **237** projects · **71** actively maintained · **11** 🔥 hot · **49** 🪦 on the graveyard shelf.
+> Tracking **241** projects · **71** actively maintained · **11** 🔥 hot · **49** 🪦 on the graveyard shelf.
 
 - [What is an awesome list?](https://github.com/sindresorhus/awesome/blob/master/awesome.md)
 - [Contribution guide](contributing.md) [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](https://github.com/DavidLambauer/awesome-magento2/issues)
@@ -258,6 +258,7 @@ The storefront of Magento 2 can be styled in numerous ways:
 - [Opengento GDPR](https://github.com/opengento/magento2-gdpr) - Magento 2 GDPR module to help be GDPR compliant.
 - [hyva-ai-tools](https://github.com/hyva-themes/hyva-ai-tools) - AI-powered skills for Magento 2 development with Hyva Theme. These skills extend AI coding assistants with specialized knowledge for creating Hyva themes, modules, and CMS components.
 - [module-page-builder-widget](https://github.com/mage-os/module-page-builder-widget) - Native Magento Page Builder support for CMS Widgets
+- [Angeo LLMs.txt](https://github.com/angeo-dev/module-llms-txt) - Generates llms.txt, llms-full.txt and JSONL files so AI crawlers can read the catalog.
 - [magento2-catalog-infinite-scroll](https://github.com/CoullWorks/magento2-catalog-infinite-scroll) - AJAX infinite scroll and load-more for any product list (category, search, Page Builder, CMS and widget lists), with masonry layouts.
 
 ### Marketing
@@ -298,6 +299,7 @@ The storefront of Magento 2 can be styled in numerous ways:
 - [Product Links Navigator](https://github.com/elninotech/ElNino_ProductLinksNavigator) - Enhances admin product-to-product navigation. Adds direct frontend/backend links to products in grids and modals, and a "Parent Products" tab.
 - [magento2-composer-dashboard](https://github.com/LBannenberg/magento2-composer-dashboard) - Admin dashboard showing installed Composer packages and available updates.
 - [EU Tax Rate Sync](https://github.com/storetown-media/stm-magento-2-eu-tax-rate-sync) - Keeps EU VAT rates (plus CH, GB, NO) up to date and creates the matching tax rules; rates changed by hand are kept.
+- [Mago](https://github.com/mago-assistant/mago) - AI admin assistant that answers questions about the store and changes settings after confirmation.
 
 <details>
 <summary>🪦 Graveyard — projects no longer recommended</summary>
@@ -338,6 +340,7 @@ The storefront of Magento 2 can be styled in numerous ways:
 - [Interceptor Optimization](https://github.com/creatuity/magento2-interceptors) - New interceptors approach for Magento 2.
 - [Clean Media](https://github.com/sivaschenko/magento2-clean-media) - A module that provides information about media files and potential removal options.
 - [Magento 2 Ngrok](https://github.com/shkoliar/magento-ngrok) - Magento 2 Ngrok Integration.
+- [Govard](https://github.com/ddtcorex/govard) - Go-based local development orchestrator with Docker stacks, local HTTPS and first-class Magento support.
 
 ### Proprietary Extensions
 
@@ -528,6 +531,7 @@ Community members worth following — talks, blog posts, open-source maintenance
 
 - [Awesome PHP](https://github.com/ziadoz/awesome-php) - A curated list of awesome PHP resources.
 - [Mageres](https://github.com/aleron75/mageres) - Alessandro Ronchi's list of resources for Magento 1 and Magento 2.
+- [Awesome Magento AI](https://github.com/MagePsycho/awesome-magento-ai) - A curated list of AI tools for Magento 2, Adobe Commerce and Mage-OS.
 
 <details>
 <summary>🪦 Graveyard — projects no longer recommended</summary>
