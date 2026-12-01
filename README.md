@@ -22,7 +22,7 @@
 
 > A curated list of awesome Magento 2 Extensions & Resources.
 
-> Tracking **232** projects · **71** actively maintained · **11** 🔥 hot · **50** 🪦 on the graveyard shelf.
+> Tracking **237** projects · **71** actively maintained · **11** 🔥 hot · **49** 🪦 on the graveyard shelf.
 
 - [What is an awesome list?](https://github.com/sindresorhus/awesome/blob/master/awesome.md)
 - [Contribution guide](contributing.md) [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](https://github.com/DavidLambauer/awesome-magento2/issues)
@@ -141,6 +141,7 @@ The storefront of Magento 2 can be styled in numerous ways:
 - [madock](https://github.com/faradey/madock) 🫡 - Go CLI for Docker-based Magento 2 development environments — several projects side by side, database import/export, Xdebug, Varnish, snapshots and sync with a remote dev site.
 - [Mage](https://github.com/GrimLink/mage) 🫡 - Simplifies bin/magento commands with shortcuts and productivity helpers.
 - [MageForge](https://github.com/OpenForgeProject/mageforge) 🫡 - Magento 2 CLI automatic theme builder (Hyvä ready).
+- [magento2-devcontainer](https://github.com/graycoreio/magento2-devcontainer) 🫡 - Devcontainer for Magento 2 development.
 - [Mage Chrome Toolbar](https://github.com/magespecialist/mage-chrome-toolbar) - Chrome extension for Magento 2 development by MageSpecialist.
 - [AmpersandHQ/ampersand-magento2-upgrade-patch-helper](https://github.com/AmpersandHQ/ampersand-magento2-upgrade-patch-helper) - Helper script to aid upgrading Magento 2 websites by detecting overrides.
 - [MageSpecialist DevTools for Magento 2](https://github.com/magespecialist/m2-MSP_DevTools) - Developer toolbar for Magento 2.
@@ -170,6 +171,8 @@ The storefront of Magento 2 can be styled in numerous ways:
 ### Development Utilities
 
 - [Magento Cache Clean](https://github.com/mage2tv/magento-cache-clean) 🔥 - A faster drop-in replacement for bin/magento cache:clean with file watcher by Vinai Kopp.
+- [magento2-regenerate_url_rewrites](https://github.com/olegkoval/magento2-regenerate_url_rewrites) 🫡 - Console command to regenerate the URL rewrites of products and categories.
+- [magento2-regenerate-catalog-urls](https://github.com/elgentos/magento2-regenerate-catalog-urls) 🫡 - Console commands to regenerate product and category URL rewrites and category URL paths.
 - [Magewire PHP](https://github.com/magewirephp/magewire) 🫡 - A Laravel Livewire port for building complex AJAX-based components with ease. Used by the Hyvä Checkout.
 - [Scope Hints](https://github.com/avstudnitz/AvS_ScopeHint2) 🫡 - Displays additional information in the Store Configuration by Andreas von Studnitz.
 - [bitExpert/phpstan-magento](https://github.com/bitExpert/phpstan-magento) 🫡 - Magento-specific extension for PHPStan.
@@ -186,6 +189,7 @@ The storefront of Magento 2 can be styled in numerous ways:
 - [Auto Cache Flush](https://github.com/yireo/Yireo_AutoFlushCache) - Magento 2 module to automatically flush the cache.
 - [Dot Env](https://github.com/zepgram/magento-dotenv) - Magento 2 Environment Variable Component implementing Symfony Dotenv.
 - [Rest Client](https://github.com/zepgram/module-rest) - Technical Magento 2 module providing simple development pattern, configurations and optimizations to make REST API requests toward external services based on Guzzle Client.
+- [Magento 2 MCP Module](https://github.com/magebitcom/magento2-mcp-module) - Extensible MCP server module that lets MCP-compatible AI agents work with a store.
 - [Magento 2 Model Generator / CRUD Generator](https://www.model-generator.com/) - A more up-to-date version of a Magento 2 Model & CRUD Generator by Michiel Gerritsen.
 - [Simon's Troubleshooting Guide](https://gist.github.com/ProcessEight/000245eac361cbcfeb9daf6de3c1c2e4) - A list with the most common errors you encounter during development.
 
@@ -213,6 +217,7 @@ The storefront of Magento 2 can be styled in numerous ways:
 
 - [de_DE](https://github.com/splendidinternet/Magento2_German_LocalePack_de_DE) 🔥 🫡 - German Language Package.
 - [tr_TR](https://github.com/hidonet/magento2-language-tr_tr) 🫡 - Turkish Language Package.
+- [module-eu-withdrawal](https://github.com/mageme/module-eu-withdrawal) 🫡 - EU withdrawal button (Widerrufsbutton) required by Directive (EU) 2023/2673, with audit trail and confirmation receipt. Hyvä-compatible.
 - [pl_PL](https://github.com/SnowdogApps/magento2-pl_pl) - Polish Language Package.
 - [it_IT](https://github.com/mageplaza/magento-2-italian-language-pack) - Italian Language Package.
 - [nl_NL](https://github.com/magento-l10n/language-nl_NL) - Dutch Language Package.
@@ -253,6 +258,7 @@ The storefront of Magento 2 can be styled in numerous ways:
 - [Opengento GDPR](https://github.com/opengento/magento2-gdpr) - Magento 2 GDPR module to help be GDPR compliant.
 - [hyva-ai-tools](https://github.com/hyva-themes/hyva-ai-tools) - AI-powered skills for Magento 2 development with Hyva Theme. These skills extend AI coding assistants with specialized knowledge for creating Hyva themes, modules, and CMS components.
 - [module-page-builder-widget](https://github.com/mage-os/module-page-builder-widget) - Native Magento Page Builder support for CMS Widgets
+- [magento2-catalog-infinite-scroll](https://github.com/CoullWorks/magento2-catalog-infinite-scroll) - AJAX infinite scroll and load-more for any product list (category, search, Page Builder, CMS and widget lists), with masonry layouts.
 
 ### Marketing
 
@@ -260,6 +266,10 @@ The storefront of Magento 2 can be styled in numerous ways:
 - [MagePlaza Seo](https://github.com/mageplaza/magento-2-seo-extension) 🫡 - Well-documented multi-purpose SEO Extension.
 - [magento2-withdrawl](https://github.com/Zwernemann/magento2-withdrawl) 🫡 - Magento 2 module providing a compliant EU withdrawal button required from June 19, 2026 (§356a BGB / Directive (EU) 2023/2673). Enables customers and guests to revoke orders via a simple form (name, order number, email), sends automatic confirmation emails, and allows admin management in the backend.
 - [module-blog](https://github.com/mage-os-lab/module-blog) 🫡 - Blog module for Mage-OS / Magento 2 with posts, categories, tags, authors, scheduled publishing, SEO, RSS, sitemap, 6 widgets, and a full GraphQL API. Luma + Hyvä.
+- [Mage-OS RMA](https://github.com/mage-os/module-rma) 🫡 - Return Merchandise Authorization (RMA) for Mage-OS and Magento Open Source.
+- [ACP-for-Magento-2](https://github.com/run-as-root/ACP-for-Magento-2) - Agentic Commerce Protocol integration, with a product feed for AI shopping agents.
+- [Mage-OS Shopping Feed](https://github.com/mage-os/module-shopping-feed) - Product feeds for Google Shopping, Meta, Microsoft, TikTok and Pinterest, with custom mappings, filters and scheduling.
+- [Mageplaza SMTP](https://github.com/mageplaza/magento-2-smtp) - Send transactional emails through a custom SMTP server, with an email log.
 
 <details>
 <summary>🪦 Graveyard — projects no longer recommended</summary>
@@ -286,6 +296,7 @@ The storefront of Magento 2 can be styled in numerous ways:
 - [PageNotFound](https://github.com/experius/Magento-2-Module-PageNotFound) - Saves upcoming 404s in your database with the possibility to create a redirect.
 - [Reset UI Bookmarks](https://github.com/magenizr/Magenizr_ResetUiBookmarks) - Allows admin users to reset their own UI bookmarks such as filter state, column positions and applied sorting (e.g. Sales > Orders).
 - [Product Links Navigator](https://github.com/elninotech/ElNino_ProductLinksNavigator) - Enhances admin product-to-product navigation. Adds direct frontend/backend links to products in grids and modals, and a "Parent Products" tab.
+- [magento2-composer-dashboard](https://github.com/LBannenberg/magento2-composer-dashboard) - Admin dashboard showing installed Composer packages and available updates.
 - [EU Tax Rate Sync](https://github.com/storetown-media/stm-magento-2-eu-tax-rate-sync) - Keeps EU VAT rates (plus CH, GB, NO) up to date and creates the matching tax rules; rates changed by hand are kept.
 
 <details>
@@ -300,6 +311,7 @@ The storefront of Magento 2 can be styled in numerous ways:
 
 ### Security
 
+- [m2-meta-security-patches](https://github.com/SamJUK/m2-meta-security-patches) - Composer meta-package that applies the critical and isolated security patches Adobe releases.
 - [Magento Quality Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) - Every Magento / Adobe Commerce patch you need all in one place.
 
 ### Payment Service Provider
@@ -316,7 +328,10 @@ The storefront of Magento 2 can be styled in numerous ways:
 
 ### Infrastructure
 
+- [Magento-nginx-config](https://github.com/magenx/Magento-nginx-config) 🔥 - Optimised Nginx configuration for Magento 2.
 - [Ethan3600/magento2-CronjobManager](https://github.com/Ethan3600/magento2-CronjobManager) 🔥 - Cron Job Manager for Magento 2.
+- [Magento Inventory (MSI)](https://github.com/magento/inventory) 🫡 - Source of the Multi-Source Inventory modules.
+- [Yireo_Webp2](https://github.com/yireo/Yireo_Webp2) 🫡 - Adds WebP image support to Magento 2.
 - [magento-cache-clean](https://github.com/mage-os/magento-cache-clean) 🫡 - A faster drop in replacement for bin/magento cache:clean with file watcher
 - [module-theme-optimization](https://github.com/mage-os/module-theme-optimization) 🫡 - bfcache, speculative loading, and view transitions for Magento
 - [Fastly Extension](https://github.com/fastly/fastly-magento2) - Magento 2 Fastly integration.
@@ -334,6 +349,7 @@ The storefront of Magento 2 can be styled in numerous ways:
 - [magento2-default-theme](https://github.com/hyva-themes/magento2-default-theme) - A Magento theme built with Tailwind
 - [magento2-theme-module](https://github.com/hyva-themes/magento2-theme-module) - Magento Tailwind Theme companion module
 - [magento2-default-theme-csp](https://github.com/hyva-themes/magento2-default-theme-csp) - A strict CSP compatible Magento theme built with Tailwind and Alpine.js
+- [Satoshi for Hyvä](https://github.com/scandiweb/satoshi-hyva) - Open-source storefront theme built on top of Hyvä.
 
 <details>
 <summary>🪦 Graveyard — projects no longer recommended</summary>
@@ -451,6 +467,7 @@ The storefront of Magento 2 can be styled in numerous ways:
 
 ## Platforms
 
+- [Mage-OS](https://github.com/mage-os/mageos-magento2) 🫡 - Independent, community-driven distribution of Magento Open Source.
 - [StackExchange](http://magento.stackexchange.com/) - Q&A forum for Magento developers.
 
 ---
@@ -504,13 +521,6 @@ Community members worth following — talks, blog posts, open-source maintenance
 - [Vinai Kopp](https://mage2.tv/) - President of Mage-OS; Technical Director at Hyva Themes; 3x Magento Master; creator of Mage2Katas; lead of the Mage-OS Technical Working Group.
 - [Willem Poortman](https://wpoortman.nl) - Senior Developer at Hyva Themes; creator of the Magewire framework for server-side Magento 2 components.
 - [Willem Wigman](https://www.hyva.io/blog/author/willemwigman) - Founder and CEO of Hyva Themes; creator of the Hyva frontend framework for Magento 2; released Hyva as open source in November 2025.
-
-<details>
-<summary>🪦 Graveyard — projects no longer recommended</summary>
-
-- [Noah Oken-Berg](https://www.abovethefray.com) - Chair of the Magento Association Board of Directors; CEO of Above The Fray; focused on community governance and sustainable ecosystem growth.
-
-</details>
 
 ---
 
