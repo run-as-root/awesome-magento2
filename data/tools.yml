@@ -143,3 +143,8 @@
   description: Devcontainer for Magento 2 development.
   type: github_repo
   added: "2026-06-24"
+- name: 12happy
+  url: https://www.12hpy.com/magento-uptime-monitoring?utm_source=awesome-magento2&utm_medium=listing
+  description: Hosted uptime monitoring for Magento and Adobe Commerce stores (storefront, catalog search, checkout, SSL) from three locations, with public status pages; free plan for 50 monitors, cron heartbeats and SSL expiry alerts on Pro.
+  type: vendor_site
+  added: "2026-12-09"
