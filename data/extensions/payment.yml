@@ -13,3 +13,8 @@
   description: Official Braintree Integration for Magento 2.
   type: vendor_site
   added: "2018-01-01"
+- name: Caravel Pay
+  url: https://github.com/caravelpay/caravel-pay-magento2
+  description: Hosted card, Apple Pay, Google Pay, PayPal, and Venmo payment module for Magento 2, Adobe Commerce, and Mage-OS with direct Polygon USDC payouts (2% Caravel fee on top of card provider fees).
+  type: github_repo
+  added: "2026-12-13"
