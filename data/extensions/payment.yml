@@ -13,3 +13,8 @@
   description: Official Braintree Integration for Magento 2.
   type: vendor_site
   added: "2018-01-01"
+- name: NoncePay
+  url: https://github.com/Nonce-pay/noncepay-magento
+  description: Non-custodial crypto payments (USDT, USDC, BTC, ETH, SOL) forwarded to the merchant's own wallet.
+  type: github_repo
+  added: "2026-12-05"
