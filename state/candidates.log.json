@@ -376,5 +376,13 @@
         "description": "Docker-based Magento 2 and Mage-OS development environment. Measure PHP, JavaScript, HTML/PHTML templates and Magento XML configuration with Cypress or Playwright E2E tests. Supports Luma and Hyv\u00e4 CSP.",
         "stars": 14,
         "decided_at": "2026-12-01T16:00:00Z"
+    },
+    "https://github.com/hattabgroup/qa-impact": {
+        "status": "pending",
+        "suggested_yaml": "extensions/_triage.yml",
+        "discovered_at": "2026-12-14T06:21:31Z",
+        "full_name": "hattabgroup/qa-impact",
+        "description": "Turns Git changes into evidence-backed regression checklists for Magento 2",
+        "stars": 10
     }
 }
