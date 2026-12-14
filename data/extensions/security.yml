@@ -8,3 +8,8 @@
   description: Composer meta-package that applies the critical and isolated security patches Adobe releases.
   type: github_repo
   added: "2026-12-01"
+- name: TrustCaptcha for Magento 2
+  url: https://packagist.org/packages/trustcomponent/trustcaptcha-magento2
+  description: Storefront CAPTCHA extension for customer sign-in, registration, contact forms, and other Magento forms without visual puzzles.
+  type: packagist_pkg
+  added: "2026-12-11"
