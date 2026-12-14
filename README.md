@@ -320,6 +320,7 @@ The storefront of Magento 2 can be styled in numerous ways:
 
 - [PAYONE](https://github.com/PAYONE-GmbH/magento-2) 🫡 - PAYONE Payment Integration.
 - [Braintree Payments](https://marketplace.magento.com/paypal-module-braintree.html) - Official Braintree Integration for Magento 2.
+- [OxPay](https://github.com/Oxchanger/oxpay-magento2) - Open-source MIT crypto payment gateway (USDT, USDC, TON, SOL, BTC) with Non-Custodial & Custodial modes and HMAC-SHA256 webhooks.
 
 <details>
 <summary>🪦 Graveyard — projects no longer recommended</summary>
