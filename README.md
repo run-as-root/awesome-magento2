@@ -156,6 +156,8 @@ The storefront of Magento 2 can be styled in numerous ways:
 - [magento.watch](https://magento.watch) - Release dates, end-of-life dates and system requirements for every Magento, Adobe Commerce and Mage-OS version, plus security bulletins with fixed-in versions, Quality Patches and upstream fixes per release. Free JSON API and MCP server.
 - [Tablerates Generator](https://www.tableratesgenerator.com/) - Generate tablerates online.
 
+- [EAA & WCAG 2.2 Action](https://github.com/limbslayer5/eaa-wcag-action) - Zero-dependency MIT Node.js CLI and GitHub Action for auditing Magento 2 storefronts against WCAG 2.2 AA, EU EAA, and Google Consent Mode v2 regressions with SARIF and PR-comment output.
+
 <details>
 <summary>🪦 Graveyard — projects no longer recommended</summary>
 
