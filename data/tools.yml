@@ -113,6 +113,11 @@
   description: Magento 2 module that finds potential URL-related problems in your catalog data.
   type: github_repo
   added: "2022-01-01"
+- name: Catalog Match
+  url: https://github.com/ntbaoheyhey/catalog-ocr-review
+  description: Compare supplier CSVs with Magento 2 product exports by SKU and flag price, quantity and attribute differences offline.
+  type: github_repo
+  added: "2026-12-16"
 - name: Mage Wizard
   url: https://github.com/clickAndMortar/mage-wizard
   description: Local web UI to view and create modules, plugins, configs, observers, commands, crontabs directly in a Magento 2 codebase.
