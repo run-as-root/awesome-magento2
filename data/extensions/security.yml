@@ -8,3 +8,23 @@
   description: Composer meta-package that applies the critical and isolated security patches Adobe releases.
   type: github_repo
   added: "2026-12-01"
+- name: CMS Script Watch
+  url: https://github.com/mcsventures/magento2-cms-script-watch
+  description: Scans CMS blocks, pages, design config, layout updates and MySQL triggers for injected skimmer scripts and emails the admin. Read-only.
+  type: github_repo
+  added: "2026-12-17"
+- name: Failed Payment Log
+  url: https://github.com/mcsventures/magento2-failed-payment-log
+  description: Logs every failed order and payment attempt (IP, email, method, error) and emails when failures spike, so card-testing attacks show up in the admin.
+  type: github_repo
+  added: "2026-12-17"
+- name: CSP Report Collector
+  url: https://github.com/mcsventures/magento2-csp-report-collector
+  description: Stores Content Security Policy violation reports in the store database, groups them by blocked host and builds the csp_whitelist.xml entry.
+  type: github_repo
+  added: "2026-12-17"
+- name: Security Headers
+  url: https://github.com/mcsventures/magento2-security-headers
+  description: Adds HSTS, Referrer-Policy, Permissions-Policy and related headers from admin settings without replacing existing ones; CLI command to check any URL.
+  type: github_repo
+  added: "2026-12-17"
