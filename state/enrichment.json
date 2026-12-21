@@ -1,9 +1,9 @@
 {
     "https://www.atwix.com/blog/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "blog": {
             "feed_url": "https://www.atwix.com/feed/",
-            "last_post": "2026-12-11T17:03:46Z"
+            "last_post": "2026-12-16T09:10:51Z"
         },
         "signals": {
             "actively_maintained": true,
@@ -12,7 +12,7 @@
         }
     },
     "https://www.classyllama.com/blog": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "blog": {
             "feed_url": "https://classyllama.com/feed/",
             "last_post": "2026-12-04T19:11:21Z"
@@ -24,7 +24,7 @@
         }
     },
     "https://dev98.de/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "blog": {
             "feed_url": "https://dev98.de/feed/",
             "last_post": "2025-02-12T12:22:02Z"
@@ -36,10 +36,10 @@
         }
     },
     "https://firebearstudio.com/blog": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "blog": {
             "feed_url": "https://firebearstudio.com/blog/feed",
-            "last_post": "2026-12-13T01:57:10Z"
+            "last_post": "2026-12-21T01:10:48Z"
         },
         "signals": {
             "actively_maintained": true,
@@ -48,7 +48,7 @@
         }
     },
     "http://store.fooman.co.nz/blog": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "blog": {
             "feed_url": null,
             "last_post": null
@@ -60,7 +60,7 @@
         }
     },
     "http://inchoo.net/category/magento-2/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "blog": {
             "feed_url": "https://inchoo.net/feed/",
             "last_post": "2026-09-29T06:56:54Z"
@@ -72,7 +72,7 @@
         }
     },
     "https://m.academy/blog/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "blog": {
             "feed_url": "https://m.academy/feed",
             "last_post": "2026-10-22T00:00:00Z"
@@ -84,7 +84,7 @@
         }
     },
     "https://www.integer-net.com/blog/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "blog": {
             "feed_url": null,
             "last_post": null
@@ -96,7 +96,7 @@
         }
     },
     "https://magecomp.com/blog/category/magento-2/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "blog": {
             "feed_url": "https://magecomp.com/blog/web-stories/feed/",
             "last_post": null
@@ -108,7 +108,7 @@
         }
     },
     "https://blog.bitexpert.de/blog/tags/magento": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "blog": {
             "feed_url": null,
             "last_post": null
@@ -120,7 +120,7 @@
         }
     },
     "https://blog.onestepcheckout.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "blog": {
             "feed_url": "https://blog.onestepcheckout.com/feed/",
             "last_post": null
@@ -132,7 +132,7 @@
         }
     },
     "http://magetalk.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "blog": {
             "feed_url": "http://magetalk.com/feed",
             "last_post": null
@@ -144,7 +144,7 @@
         }
     },
     "http://alanstorm.com/category/magento-2/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "blog": {
             "feed_url": "https://alanastorm.com/feed/feed.xml",
             "last_post": null
@@ -156,7 +156,7 @@
         }
     },
     "https://www.schmengler-se.de/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "blog": {
             "feed_url": null,
             "last_post": null
@@ -168,7 +168,7 @@
         }
     },
     "https://jigarkarangiya.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "blog": {
             "feed_url": "https://jigarkarangiya.com/feed.xml",
             "last_post": "2026-11-26T00:00:00Z"
@@ -180,7 +180,7 @@
         }
     },
     "https://magento.stackexchange.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -191,7 +191,7 @@
         }
     },
     "https://www.reddit.com/r/Magento/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-12-07T02:02:54Z"
         },
@@ -202,7 +202,7 @@
         }
     },
     "https://extdn.org/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -213,7 +213,7 @@
         }
     },
     "https://mage-os.org/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -224,7 +224,7 @@
         }
     },
     "https://www.magentoassociation.org/home": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -235,7 +235,7 @@
         }
     },
     "https://firegento.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -246,7 +246,7 @@
         }
     },
     "https://www.dutchento.org/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -257,7 +257,7 @@
         }
     },
     "https://opengento.fr/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -268,7 +268,7 @@
         }
     },
     "https://www.customgento.com/extensions/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-04-20T10:15:02Z"
         },
@@ -279,7 +279,7 @@
         }
     },
     "https://www.hyva.io/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -290,7 +290,7 @@
         }
     },
     "https://www.integer-net.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -301,7 +301,7 @@
         }
     },
     "https://www.modulwerft.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-04-20T10:15:02Z"
         },
@@ -312,7 +312,7 @@
         }
     },
     "https://www.paradoxlabs.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-09-07T02:05:25Z"
         },
@@ -323,7 +323,7 @@
         }
     },
     "https://www.proxiblue.com.au/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-05-04T03:01:31Z"
         },
@@ -334,7 +334,7 @@
         }
     },
     "https://www.run-as-root.sh/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -345,7 +345,7 @@
         }
     },
     "https://smile.io/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -356,7 +356,7 @@
         }
     },
     "https://www.yireo.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-06-01T03:03:21Z"
         },
@@ -367,7 +367,7 @@
         }
     },
     "https://www.mageunconference.org/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "event": {
             "latest_year_on_page": 2025
         },
@@ -378,7 +378,7 @@
         }
     },
     "https://mageunconference.nl/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "event": {
             "latest_year_on_page": 2026
         },
@@ -389,7 +389,7 @@
         }
     },
     "https://www.meetcommerce.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "event": {
             "latest_year_on_page": 2026
         },
@@ -400,7 +400,7 @@
         }
     },
     "https://meetmagentobaltics.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "event": {
             "latest_year_on_page": null
         },
@@ -411,7 +411,7 @@
         }
     },
     "https://meetmagentobrasil.org/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "event": {
             "latest_year_on_page": null
         },
@@ -422,7 +422,7 @@
         }
     },
     "https://meetmagentofl.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "event": {
             "latest_year_on_page": 2027
         },
@@ -433,7 +433,7 @@
         }
     },
     "https://www.meetmagento.in/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "event": {
             "latest_year_on_page": 2027
         },
@@ -444,18 +444,18 @@
         }
     },
     "https://www.meetmagento.asia/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "event": {
-            "latest_year_on_page": 2024
+            "latest_year_on_page": 2026
         },
         "signals": {
-            "actively_maintained": false,
+            "actively_maintained": true,
             "graveyard_candidate": false,
             "vitality_hot": false
         }
     },
     "https://nl.meet-magento.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "event": {
             "latest_year_on_page": 2027
         },
@@ -466,7 +466,7 @@
         }
     },
     "https://meetmagentonyc.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "event": {
             "latest_year_on_page": 2027
         },
@@ -477,7 +477,7 @@
         }
     },
     "https://meetmagento.pl/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "event": {
             "latest_year_on_page": 2027
         },
@@ -488,7 +488,7 @@
         }
     },
     "https://ro.meet-magento.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "event": {
             "latest_year_on_page": 2025
         },
@@ -499,7 +499,7 @@
         }
     },
     "https://meetmagento.sg/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "event": {
             "latest_year_on_page": null
         },
@@ -510,7 +510,7 @@
         }
     },
     "https://meet-magento.co.uk/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "event": {
             "latest_year_on_page": 2027
         },
@@ -521,9 +521,9 @@
         }
     },
     "https://github.com/bitExpert/magento2-force-login": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 168,
+            "stars": 169,
             "last_commit": "2026-08-17T08:49:45Z",
             "last_release": "2026-08-17T08:49:46Z",
             "archived": false,
@@ -536,10 +536,10 @@
         }
     },
     "https://github.com/yireo/Yireo_CheckoutTester2": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 93,
-            "last_commit": "2026-12-03T08:44:22Z",
+            "last_commit": "2026-12-15T22:41:45Z",
             "last_release": "2026-12-03T08:44:24Z",
             "archived": false,
             "fork": false
@@ -551,9 +551,9 @@
         }
     },
     "https://github.com/magepal/magento2-preview-checkout-success-page": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 78,
+            "stars": 77,
             "last_commit": "2026-05-15T16:55:52Z",
             "last_release": "2026-05-14T20:18:14Z",
             "archived": false,
@@ -566,7 +566,7 @@
         }
     },
     "https://github.com/firegento/FireGento_FastSimpleImport2": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 140,
             "last_commit": "2026-11-16T07:54:34Z",
@@ -581,7 +581,7 @@
         }
     },
     "https://github.com/techdivision/import": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 127,
             "last_commit": "2026-11-19T14:40:39Z",
@@ -596,10 +596,10 @@
         }
     },
     "https://github.com/SnowdogApps/magento2-menu": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 335,
-            "last_commit": "2026-12-07T16:39:12Z",
+            "last_commit": "2026-12-14T17:00:23Z",
             "last_release": "2025-12-01T13:59:09Z",
             "archived": false,
             "fork": false
@@ -611,10 +611,10 @@
         }
     },
     "https://github.com/experius/Magento-2-Module-PageNotFound": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 45,
-            "last_commit": "2026-12-13T21:47:46Z",
+            "last_commit": "2026-12-14T06:44:43Z",
             "last_release": "2026-08-26T14:12:59Z",
             "archived": false,
             "fork": false
@@ -626,9 +626,9 @@
         }
     },
     "https://github.com/justbetter/magento2-sentry": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 190,
+            "stars": 191,
             "last_commit": "2026-11-03T13:35:48Z",
             "last_release": "2026-11-03T13:35:49Z",
             "archived": false,
@@ -641,10 +641,10 @@
         }
     },
     "https://github.com/magepal/magento2-gmail-smtp-app": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 329,
-            "last_commit": "2026-12-10T18:20:42Z",
+            "last_commit": "2026-12-15T15:42:49Z",
             "last_release": "2026-12-10T18:20:43Z",
             "archived": false,
             "fork": false
@@ -656,7 +656,7 @@
         }
     },
     "https://github.com/Vinai/module-customer-password-command": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 27,
             "last_commit": "2022-06-15T09:11:55Z",
@@ -671,10 +671,10 @@
         }
     },
     "https://github.com/magepal/magento2-guest-to-customer": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 68,
-            "last_commit": "2026-12-02T20:04:26Z",
+            "last_commit": "2026-12-15T15:45:56Z",
             "last_release": "2026-11-30T20:56:41Z",
             "archived": false,
             "fork": false
@@ -686,7 +686,7 @@
         }
     },
     "https://github.com/magenizr/Magenizr_ResetUiBookmarks": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 38,
             "last_commit": "2026-08-04T09:12:28Z",
@@ -701,7 +701,7 @@
         }
     },
     "https://github.com/redchamps/clean-admin-menu": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 166,
             "last_commit": "2025-04-16T16:51:08Z",
@@ -716,7 +716,7 @@
         }
     },
     "https://github.com/shkoliar/magento-grid-colors": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 59,
             "last_commit": "2021-10-05T20:17:49Z",
@@ -731,7 +731,7 @@
         }
     },
     "https://github.com/extdn/extension-dashboard-m2": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 38,
             "last_commit": "2022-03-23T10:19:03Z",
@@ -746,7 +746,7 @@
         }
     },
     "https://github.com/hivecommerce/magento2-content-fuzzyfyr": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 14,
             "last_commit": "2024-09-02T04:29:07Z",
@@ -761,7 +761,7 @@
         }
     },
     "https://github.com/AmpersandHQ/magento2-disable-stock-reservation": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 230,
             "last_commit": "2026-01-21T08:11:55Z",
@@ -776,7 +776,7 @@
         }
     },
     "https://github.com/elninotech/ElNino_ProductLinksNavigator": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 17,
             "last_commit": "2025-02-27T13:55:00Z",
@@ -791,10 +791,10 @@
         }
     },
     "https://github.com/mage-os/theme-adminhtml-m137": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 39,
-            "last_commit": "2026-12-08T14:21:31Z",
+            "last_commit": "2026-12-14T16:32:08Z",
             "last_release": "2026-12-01T16:31:53Z",
             "archived": false,
             "fork": false
@@ -806,7 +806,7 @@
         }
     },
     "https://github.com/hyva-themes/magento2-hyva-admin": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 176,
             "last_commit": "2026-11-27T16:35:25Z",
@@ -821,7 +821,7 @@
         }
     },
     "https://github.com/storetown-media/stm-magento-2-eu-tax-rate-sync": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 0,
             "last_commit": "2026-11-25T14:48:32Z",
@@ -836,7 +836,7 @@
         }
     },
     "https://github.com/LBannenberg/magento2-composer-dashboard": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 16,
             "last_commit": "2026-12-10T23:11:14Z",
@@ -851,10 +851,10 @@
         }
     },
     "https://github.com/mago-assistant/mago": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 28,
-            "last_commit": "2026-12-13T17:14:41Z",
+            "stars": 31,
+            "last_commit": "2026-12-18T12:22:45Z",
             "last_release": "2026-12-11T09:36:26Z",
             "archived": false,
             "fork": false
@@ -866,11 +866,11 @@
         }
     },
     "https://github.com/mageplaza/magento-2-blog-extension": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 122,
-            "last_commit": "2026-12-04T01:39:24Z",
-            "last_release": "2026-11-25T07:25:24Z",
+            "last_commit": "2026-12-15T08:09:09Z",
+            "last_release": "2026-12-15T08:09:09Z",
             "archived": false,
             "fork": false
         },
@@ -881,7 +881,7 @@
         }
     },
     "https://github.com/magefan/module-blog": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 272,
             "last_commit": "2026-11-24T17:03:59Z",
@@ -896,9 +896,9 @@
         }
     },
     "https://github.com/opengento/magento2-gdpr": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 148,
+            "stars": 147,
             "last_commit": "2025-07-23T14:36:16Z",
             "last_release": "2025-07-23T14:23:55Z",
             "archived": false,
@@ -911,10 +911,10 @@
         }
     },
     "https://github.com/mage-os/module-page-builder-widget": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 31,
-            "last_commit": "2026-12-08T14:21:39Z",
+            "last_commit": "2026-12-15T09:22:58Z",
             "last_release": "2026-05-15T00:45:13Z",
             "archived": false,
             "fork": false
@@ -926,9 +926,9 @@
         }
     },
     "https://github.com/hyva-themes/hyva-ai-tools": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 86,
+            "stars": 90,
             "last_commit": "2026-11-16T14:42:10Z",
             "last_release": null,
             "archived": false,
@@ -941,7 +941,7 @@
         }
     },
     "https://github.com/run-as-root/magento-2-seeder": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 38,
             "last_commit": "2026-12-13T21:15:25Z",
@@ -956,11 +956,11 @@
         }
     },
     "https://github.com/CoullWorks/magento2-catalog-infinite-scroll": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 9,
-            "last_commit": "2026-11-17T19:37:56Z",
-            "last_release": "2026-11-17T19:37:57Z",
+            "last_commit": "2026-12-14T11:30:54Z",
+            "last_release": "2026-12-14T11:30:55Z",
             "archived": false,
             "fork": false
         },
@@ -971,7 +971,7 @@
         }
     },
     "https://github.com/angeo-dev/module-llms-txt": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 20,
             "last_commit": "2026-12-02T06:30:25Z",
@@ -986,9 +986,9 @@
         }
     },
     "https://github.com/deployphp/deployer/blob/master/recipe/magento2.php": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 11127,
+            "stars": 11139,
             "last_commit": "2026-08-26T14:50:06Z",
             "last_release": "2026-05-18T17:00:40Z",
             "archived": false,
@@ -1001,7 +1001,7 @@
         }
     },
     "https://github.com/jalogut/magento2-deployer-plus": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 201,
             "last_commit": "2022-10-03T07:37:24Z",
@@ -1016,10 +1016,10 @@
         }
     },
     "https://github.com/extdn/github-actions-m2": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 142,
-            "last_commit": "2026-12-10T12:21:28Z",
+            "last_commit": "2026-12-15T15:05:51Z",
             "last_release": "2022-02-08T12:48:03Z",
             "archived": false,
             "fork": false
@@ -1031,7 +1031,7 @@
         }
     },
     "https://github.com/crealoz/easyaudit-cli": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 16,
             "last_commit": "2026-12-10T20:05:01Z",
@@ -1046,7 +1046,7 @@
         }
     },
     "https://github.com/elgentos/magento2-cypress-testing-suite/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 171,
             "last_commit": "2024-03-28T10:51:50Z",
@@ -1061,9 +1061,9 @@
         }
     },
     "https://github.com/semaio/Magento2-ConfigImportExport": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 165,
+            "stars": 164,
             "last_commit": "2026-12-11T13:15:53Z",
             "last_release": "2026-12-11T13:15:54Z",
             "archived": false,
@@ -1076,10 +1076,10 @@
         }
     },
     "https://github.com/yireo/Yireo_Whoops": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 101,
-            "last_commit": "2026-12-11T04:56:36Z",
+            "last_commit": "2026-12-15T22:41:59Z",
             "last_release": "2026-12-08T19:11:24Z",
             "archived": false,
             "fork": false
@@ -1091,7 +1091,7 @@
         }
     },
     "https://github.com/mage2tv/magento-cache-clean": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 543,
             "last_commit": "2025-07-11T13:46:45Z",
@@ -1106,7 +1106,7 @@
         }
     },
     "https://github.com/mgtcommerce/Mgt_Developertoolbar": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 304,
             "last_commit": "2023-12-11T14:08:58Z",
@@ -1121,7 +1121,7 @@
         }
     },
     "https://github.com/ho-nl/magento2-Ho_Templatehints": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 287,
             "last_commit": "2025-05-12T08:51:36Z",
@@ -1136,7 +1136,7 @@
         }
     },
     "https://github.com/avstudnitz/AvS_ScopeHint2": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 174,
             "last_commit": "2026-12-13T13:43:06Z",
@@ -1151,25 +1151,25 @@
         }
     },
     "https://github.com/ctidigital/magento2-configurator": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 174,
-            "last_commit": "2026-08-20T14:59:35Z",
-            "last_release": "2023-08-25T14:39:25Z",
+            "last_commit": "2026-12-17T10:23:41Z",
+            "last_release": "2026-12-16T15:24:22Z",
             "archived": false,
             "fork": false
         },
         "signals": {
-            "actively_maintained": false,
+            "actively_maintained": true,
             "graveyard_candidate": false,
             "vitality_hot": false
         }
     },
     "https://github.com/yireo/Yireo_AutoFlushCache": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 28,
-            "last_commit": "2026-12-10T08:02:01Z",
+            "last_commit": "2026-12-15T22:41:43Z",
             "last_release": "2026-12-10T08:02:02Z",
             "archived": false,
             "fork": false
@@ -1181,7 +1181,7 @@
         }
     },
     "https://github.com/lfolco/phpstorm-m2-filetemplates": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 42,
             "last_commit": "2022-12-21T18:56:04Z",
@@ -1196,10 +1196,10 @@
         }
     },
     "https://github.com/gwillem/magevulndb": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 226,
-            "last_commit": "2026-11-27T11:43:59Z",
+            "last_commit": "2026-12-19T14:45:36Z",
             "last_release": null,
             "archived": false,
             "fork": false
@@ -1211,11 +1211,11 @@
         }
     },
     "https://github.com/run-as-root/magento2-prometheus-exporter": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 69,
-            "last_commit": "2026-12-13T20:16:06Z",
-            "last_release": "2026-11-25T12:45:31Z",
+            "last_commit": "2026-12-14T10:37:06Z",
+            "last_release": "2026-12-14T10:37:07Z",
             "archived": false,
             "fork": false
         },
@@ -1226,10 +1226,10 @@
         }
     },
     "https://github.com/graycoreio/magento2-cors": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 104,
-            "last_commit": "2026-12-08T14:32:59Z",
+            "last_commit": "2026-12-17T16:30:10Z",
             "last_release": "2026-05-18T13:16:07Z",
             "archived": false,
             "fork": false
@@ -1241,9 +1241,9 @@
         }
     },
     "https://github.com/bitExpert/phpstan-magento": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 150,
+            "stars": 151,
             "last_commit": "2026-11-27T09:47:15Z",
             "last_release": "2026-11-27T09:47:15Z",
             "archived": false,
@@ -1256,7 +1256,7 @@
         }
     },
     "https://github.com/zepgram/magento-dotenv": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 13,
             "last_commit": "2024-02-12T12:24:23Z",
@@ -1271,7 +1271,7 @@
         }
     },
     "https://github.com/zepgram/module-rest": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 12,
             "last_commit": "2026-03-04T14:37:36Z",
@@ -1286,7 +1286,7 @@
         }
     },
     "https://www.model-generator.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-04-20T10:15:02Z"
         },
@@ -1297,7 +1297,7 @@
         }
     },
     "https://gist.github.com/ProcessEight/000245eac361cbcfeb9daf6de3c1c2e4": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-04-20T10:15:02Z"
         },
@@ -1308,10 +1308,10 @@
         }
     },
     "https://github.com/magewirephp/magewire": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 265,
-            "last_commit": "2026-12-13T14:16:14Z",
+            "last_commit": "2026-12-20T18:53:59Z",
             "last_release": "2026-11-30T19:41:48Z",
             "archived": false,
             "fork": false
@@ -1323,11 +1323,11 @@
         }
     },
     "https://github.com/LokiExtensions/Loki_Components": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 10,
-            "last_commit": "2026-12-13T08:25:32Z",
-            "last_release": "2026-12-08T19:17:06Z",
+            "last_commit": "2026-12-19T16:49:07Z",
+            "last_release": "2026-12-19T16:49:08Z",
             "archived": false,
             "fork": false
         },
@@ -1338,7 +1338,7 @@
         }
     },
     "https://github.com/elgentos/magento2-regenerate-catalog-urls": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 284,
             "last_commit": "2026-12-10T09:03:41Z",
@@ -1353,7 +1353,7 @@
         }
     },
     "https://github.com/olegkoval/magento2-regenerate_url_rewrites": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 442,
             "last_commit": "2026-11-22T19:46:12Z",
@@ -1368,11 +1368,11 @@
         }
     },
     "https://github.com/magebitcom/magento2-mcp-module": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 27,
-            "last_commit": "2026-12-10T11:08:37Z",
-            "last_release": "2026-12-04T12:46:22Z",
+            "stars": 28,
+            "last_commit": "2026-12-17T09:39:07Z",
+            "last_release": "2026-12-15T12:17:14Z",
             "archived": false,
             "fork": false
         },
@@ -1383,10 +1383,10 @@
         }
     },
     "https://github.com/fastly/fastly-magento2": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 158,
-            "last_commit": "2026-12-11T06:06:58Z",
+            "last_commit": "2026-12-16T12:24:52Z",
             "last_release": null,
             "archived": false,
             "fork": false
@@ -1398,7 +1398,7 @@
         }
     },
     "https://github.com/Ethan3600/magento2-CronjobManager": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 364,
             "last_commit": "2026-07-21T13:46:12Z",
@@ -1413,7 +1413,7 @@
         }
     },
     "https://github.com/shkoliar/magento-ngrok": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 49,
             "last_commit": "2026-06-22T12:34:44Z",
@@ -1428,7 +1428,7 @@
         }
     },
     "https://github.com/sivaschenko/magento2-clean-media": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 94,
             "last_commit": "2024-02-07T08:38:14Z",
@@ -1443,7 +1443,7 @@
         }
     },
     "https://github.com/creatuity/magento2-interceptors": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 137,
             "last_commit": "2026-04-28T12:42:33Z",
@@ -1458,10 +1458,10 @@
         }
     },
     "https://github.com/mage-os/module-theme-optimization": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 42,
-            "last_commit": "2026-12-08T14:21:09Z",
+            "stars": 43,
+            "last_commit": "2026-12-17T12:32:17Z",
             "last_release": "2026-10-27T02:52:51Z",
             "archived": false,
             "fork": false
@@ -1473,10 +1473,10 @@
         }
     },
     "https://github.com/mage-os/magento-cache-clean": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 57,
-            "last_commit": "2026-11-25T15:39:39Z",
+            "last_commit": "2026-12-14T16:32:45Z",
             "last_release": "2026-11-25T15:41:13Z",
             "archived": false,
             "fork": false
@@ -1488,10 +1488,10 @@
         }
     },
     "https://github.com/yireo/Yireo_Webp2": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 213,
-            "last_commit": "2026-12-08T19:29:36Z",
+            "last_commit": "2026-12-18T19:02:30Z",
             "last_release": "2026-12-08T19:28:53Z",
             "archived": false,
             "fork": false
@@ -1503,10 +1503,10 @@
         }
     },
     "https://github.com/magento/inventory": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 358,
-            "last_commit": "2026-11-26T15:52:02Z",
+            "last_commit": "2026-12-17T15:53:21Z",
             "last_release": "2026-10-13T14:01:54Z",
             "archived": false,
             "fork": false
@@ -1518,7 +1518,7 @@
         }
     },
     "https://github.com/magenx/Magento-nginx-config": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 504,
             "last_commit": "2026-12-11T18:04:06Z",
@@ -1533,11 +1533,11 @@
         }
     },
     "https://github.com/ddtcorex/govard": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 15,
-            "last_commit": "2026-12-12T09:32:16Z",
-            "last_release": "2026-11-12T05:55:11Z",
+            "last_commit": "2026-12-18T13:48:37Z",
+            "last_release": "2026-12-18T07:09:27Z",
             "archived": false,
             "fork": false
         },
@@ -1548,7 +1548,7 @@
         }
     },
     "https://github.com/splendidinternet/Magento2_German_LocalePack_de_DE": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 85,
             "last_commit": "2026-11-20T13:50:53Z",
@@ -1563,7 +1563,7 @@
         }
     },
     "https://github.com/staempfli/magento2-language-de-ch": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 7,
             "last_commit": "2022-04-08T10:30:11Z",
@@ -1578,7 +1578,7 @@
         }
     },
     "https://github.com/Imaginaerum/magento2-language-fr-fr": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 41,
             "last_commit": "2021-02-08T01:58:46Z",
@@ -1593,7 +1593,7 @@
         }
     },
     "https://magentodanmark.dk/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-10-26T02:09:24Z"
         },
@@ -1604,7 +1604,7 @@
         }
     },
     "https://github.com/SemExpert/Magento2-language-es_ar": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 2,
             "last_commit": "2019-12-23T17:21:11Z",
@@ -1619,7 +1619,7 @@
         }
     },
     "https://github.com/eusonlito/magento2-language-es_es": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 14,
             "last_commit": "2020-08-07T20:54:18Z",
@@ -1634,7 +1634,7 @@
         }
     },
     "https://github.com/rafaelstz/traducao_magento2_pt_br": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 73,
             "last_commit": "2023-03-15T15:11:17Z",
@@ -1649,7 +1649,7 @@
         }
     },
     "https://github.com/mageplaza/magento-2-italian-language-pack": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 15,
             "last_commit": "2024-03-21T07:45:37Z",
@@ -1664,7 +1664,7 @@
         }
     },
     "https://github.com/magento-l10n/language-nl_NL": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 8,
             "last_commit": "2026-11-13T00:06:02Z",
@@ -1679,7 +1679,7 @@
         }
     },
     "https://github.com/SnowdogApps/magento2-pl_pl": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 16,
             "last_commit": "2024-10-15T14:06:22Z",
@@ -1694,7 +1694,7 @@
         }
     },
     "https://github.com/hidonet/magento2-language-tr_tr": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 32,
             "last_commit": "2026-10-26T09:09:27Z",
@@ -1709,7 +1709,7 @@
         }
     },
     "https://github.com/EaDesgin/magento2-romanian-language-pack": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 9,
             "last_commit": "2021-04-29T13:00:25Z",
@@ -1724,7 +1724,7 @@
         }
     },
     "https://github.com/mageplaza/magento-2-finnish-language-pack": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 0,
             "last_commit": "2023-10-31T10:38:14Z",
@@ -1739,7 +1739,7 @@
         }
     },
     "https://github.com/mageplaza/magento-2-korean-language-pack": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 4,
             "last_commit": "2022-02-22T09:04:44Z",
@@ -1754,7 +1754,7 @@
         }
     },
     "https://github.com/mageplaza/magento-2-slovak-language-pack": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 0,
             "last_commit": "2023-01-25T14:56:13Z",
@@ -1769,7 +1769,7 @@
         }
     },
     "https://github.com/symfony-si/magento2-sl-si": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 12,
             "last_commit": "2018-05-27T21:50:53Z",
@@ -1784,7 +1784,7 @@
         }
     },
     "https://github.com/cubewebsites/magento2-language-en-gb": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 3,
             "last_commit": "2021-04-28T14:43:01Z",
@@ -1799,7 +1799,7 @@
         }
     },
     "https://marketplace.magento.com/inchoo-language-hr-hr.html": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -1810,9 +1810,9 @@
         }
     },
     "https://github.com/mageme/module-eu-withdrawal": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 21,
+            "stars": 20,
             "last_commit": "2026-12-09T18:22:38Z",
             "last_release": "2026-12-09T18:22:40Z",
             "archived": false,
@@ -1825,11 +1825,11 @@
         }
     },
     "https://github.com/mageplaza/magento-2-seo-extension": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 139,
-            "last_commit": "2026-11-05T04:26:36Z",
-            "last_release": "2026-11-05T04:26:37Z",
+            "last_commit": "2026-12-18T01:48:28Z",
+            "last_release": "2026-12-18T01:48:29Z",
             "archived": false,
             "fork": false
         },
@@ -1840,7 +1840,7 @@
         }
     },
     "https://github.com/staempfli/magento2-module-pdf": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 57,
             "last_commit": "2020-09-16T12:01:24Z",
@@ -1855,7 +1855,7 @@
         }
     },
     "https://github.com/magepal/magento2-google-tag-manager": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 267,
             "last_commit": "2026-10-23T15:01:32Z",
@@ -1870,7 +1870,7 @@
         }
     },
     "https://github.com/Zwernemann/magento2-withdrawl": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 31,
             "last_commit": "2026-09-11T07:08:56Z",
@@ -1885,11 +1885,11 @@
         }
     },
     "https://github.com/mage-os-lab/module-blog": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 27,
-            "last_commit": "2026-12-13T16:06:27Z",
-            "last_release": "2026-12-03T09:40:14Z",
+            "stars": 28,
+            "last_commit": "2026-12-16T08:39:22Z",
+            "last_release": "2026-12-16T08:39:23Z",
             "archived": false,
             "fork": false
         },
@@ -1900,11 +1900,11 @@
         }
     },
     "https://github.com/run-as-root/ACP-for-Magento-2": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 13,
-            "last_commit": "2026-12-13T21:39:43Z",
-            "last_release": "2026-12-01T18:36:23Z",
+            "last_commit": "2026-12-14T09:58:45Z",
+            "last_release": "2026-12-14T09:58:46Z",
             "archived": false,
             "fork": false
         },
@@ -1915,11 +1915,11 @@
         }
     },
     "https://github.com/mage-os/module-rma": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 23,
-            "last_commit": "2026-12-08T14:21:36Z",
-            "last_release": "2026-12-03T13:10:13Z",
+            "last_commit": "2026-12-20T14:33:04Z",
+            "last_release": "2026-12-16T12:24:15Z",
             "archived": false,
             "fork": false
         },
@@ -1930,10 +1930,10 @@
         }
     },
     "https://github.com/mage-os/module-shopping-feed": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 18,
-            "last_commit": "2026-12-10T15:38:06Z",
+            "last_commit": "2026-12-16T12:14:55Z",
             "last_release": "2026-10-22T05:12:06Z",
             "archived": false,
             "fork": false
@@ -1945,11 +1945,11 @@
         }
     },
     "https://github.com/mageplaza/magento-2-smtp": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 305,
-            "last_commit": "2026-12-11T11:09:51Z",
-            "last_release": "2026-12-01T03:58:47Z",
+            "stars": 304,
+            "last_commit": "2026-12-14T09:40:53Z",
+            "last_release": "2026-12-14T09:40:53Z",
             "archived": false,
             "fork": false
         },
@@ -1960,10 +1960,10 @@
         }
     },
     "https://github.com/PAYONE-GmbH/magento-2": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 28,
-            "last_commit": "2026-12-11T12:48:44Z",
+            "last_commit": "2026-12-17T09:35:38Z",
             "last_release": "2026-11-23T10:48:48Z",
             "archived": false,
             "fork": false
@@ -1975,7 +1975,7 @@
         }
     },
     "https://github.com/pmclain/module-stripe": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 47,
             "last_commit": "2018-12-18T12:07:29Z",
@@ -1990,7 +1990,7 @@
         }
     },
     "https://marketplace.magento.com/paypal-module-braintree.html": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-09-14T02:06:58Z"
         },
@@ -2001,7 +2001,7 @@
         }
     },
     "http://magicento.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-10-26T02:09:24Z"
         },
@@ -2012,7 +2012,7 @@
         }
     },
     "https://github.com/scandipwa/base-theme": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 547,
             "last_commit": "2026-11-12T17:41:47Z",
@@ -2027,7 +2027,7 @@
         }
     },
     "https://github.com/hyva-themes/magento2-default-theme-csp": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 15,
             "last_commit": "2026-12-11T11:50:34Z",
@@ -2042,7 +2042,7 @@
         }
     },
     "https://github.com/hyva-themes/magento2-default-theme": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 83,
             "last_commit": "2026-12-11T11:37:58Z",
@@ -2057,7 +2057,7 @@
         }
     },
     "https://github.com/hyva-themes/magento2-theme-module": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 22,
             "last_commit": "2026-12-11T11:32:51Z",
@@ -2072,10 +2072,10 @@
         }
     },
     "https://github.com/graphcommerce-org/graphcommerce": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 363,
-            "last_commit": "2026-12-11T14:53:27Z",
+            "stars": 362,
+            "last_commit": "2026-12-18T12:45:46Z",
             "last_release": "2026-01-07T10:06:57Z",
             "archived": false,
             "fork": false
@@ -2087,7 +2087,7 @@
         }
     },
     "https://github.com/scandiweb/satoshi-hyva": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 289,
             "last_commit": "2026-09-15T11:55:30Z",
@@ -2102,10 +2102,10 @@
         }
     },
     "https://github.com/algolia/algoliasearch-magento-2": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 191,
-            "last_commit": "2026-12-11T22:38:05Z",
+            "last_commit": "2026-12-18T13:14:52Z",
             "last_release": "2026-09-28T10:04:23Z",
             "archived": false,
             "fork": false
@@ -2117,10 +2117,10 @@
         }
     },
     "https://github.com/Smile-SA/elasticsuite/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 806,
-            "last_commit": "2026-12-07T11:00:08Z",
+            "last_commit": "2026-12-18T17:02:45Z",
             "last_release": "2026-12-07T11:00:09Z",
             "archived": false,
             "fork": false
@@ -2132,7 +2132,7 @@
         }
     },
     "https://github.com/zepgram/module-disable-search-engine": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 86,
             "last_commit": "2025-05-16T19:00:34Z",
@@ -2147,7 +2147,7 @@
         }
     },
     "https://github.com/walkwizus/magento2-module-meilisearch": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 56,
             "last_commit": "2026-11-17T04:35:41Z",
@@ -2162,11 +2162,11 @@
         }
     },
     "https://github.com/run-as-root/Typesense-Magento-2": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 13,
-            "last_commit": "2026-12-13T19:01:00Z",
-            "last_release": "2026-12-13T19:01:01Z",
+            "last_commit": "2026-12-18T17:23:10Z",
+            "last_release": "2026-12-18T17:23:12Z",
             "archived": false,
             "fork": false
         },
@@ -2177,7 +2177,7 @@
         }
     },
     "https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-04-20T10:15:02Z"
         },
@@ -2188,9 +2188,9 @@
         }
     },
     "https://github.com/SamJUK/m2-meta-security-patches": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 26,
+            "stars": 27,
             "last_commit": "2026-11-02T23:27:58Z",
             "last_release": "2026-10-15T18:32:16Z",
             "archived": false,
@@ -2203,7 +2203,7 @@
         }
     },
     "https://developer.adobe.com/commerce/frontend-core/guide/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-04-20T10:15:02Z"
         },
@@ -2214,7 +2214,7 @@
         }
     },
     "https://developer.adobe.com/commerce/pwa-studio/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-04-20T10:15:02Z"
         },
@@ -2225,7 +2225,7 @@
         }
     },
     "https://hyva.io/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-04-20T10:15:02Z"
         },
@@ -2236,9 +2236,9 @@
         }
     },
     "https://github.com/vuestorefront/vue-storefront": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 10962,
+            "stars": 10961,
             "last_commit": "2026-06-09T12:03:34Z",
             "last_release": "2025-04-23T07:41:06Z",
             "archived": false,
@@ -2251,7 +2251,7 @@
         }
     },
     "https://github.com/scandipwa/scandipwa": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 547,
             "last_commit": "2026-11-12T17:41:47Z",
@@ -2266,7 +2266,7 @@
         }
     },
     "https://breezefront.com/themes": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-04-20T10:15:02Z"
         },
@@ -2277,10 +2277,10 @@
         }
     },
     "https://github.com/mage-obsidian/module-modern-frontend": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 5,
-            "last_commit": "2026-12-12T16:44:55Z",
+            "last_commit": "2026-12-18T23:15:32Z",
             "last_release": "2026-09-29T13:52:26Z",
             "archived": false,
             "fork": false
@@ -2292,7 +2292,7 @@
         }
     },
     "https://www.davidlambauer.de": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -2303,7 +2303,7 @@
         }
     },
     "https://www.yireo.com/blog": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-11-28T15:31:27Z"
         },
@@ -2314,7 +2314,7 @@
         }
     },
     "https://mage2.tv/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-10-12T02:20:58Z"
         },
@@ -2325,7 +2325,7 @@
         }
     },
     "https://www.hyva.io/blog/author/willemwigman": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -2336,7 +2336,7 @@
         }
     },
     "https://www.hyva.io/about": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -2347,7 +2347,7 @@
         }
     },
     "https://wpoortman.nl": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -2358,7 +2358,7 @@
         }
     },
     "https://github.com/rhoerr": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -2369,7 +2369,7 @@
         }
     },
     "https://fabrizioballiano.com": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -2380,7 +2380,7 @@
         }
     },
     "https://github.com/aleron75": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -2391,7 +2391,7 @@
         }
     },
     "https://github.com/avstudnitz": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -2402,7 +2402,7 @@
         }
     },
     "https://amasty.com": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-11-09T02:03:01Z"
         },
@@ -2413,7 +2413,7 @@
         }
     },
     "https://github.com/peterjaap": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -2424,7 +2424,7 @@
         }
     },
     "https://markshust.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-11-28T15:31:27Z"
         },
@@ -2435,7 +2435,7 @@
         }
     },
     "https://m.academy/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-09-28T02:12:06Z"
         },
@@ -2446,7 +2446,7 @@
         }
     },
     "https://www.youtube.com/playlist?list=PLwB4Uz_0hoVP3Fm_c4HfNPK5JdRD6DIDl": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "youtube": {
             "last_upload": "2017-03-09T17:51:15Z"
         },
@@ -2457,7 +2457,7 @@
         }
     },
     "https://www.youtube.com/playlist?list=PLwB4Uz_0hoVMOnBRS49ICbNWOU5jhNNWC": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "youtube": {
             "last_upload": "2016-11-23T15:59:18Z"
         },
@@ -2468,7 +2468,7 @@
         }
     },
     "https://www.youtube.com/playlist?list=PLwB4Uz_0hoVOLU7LPRNL4lAmJeAv7HQ-b": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "youtube": {
             "last_upload": "2016-10-04T08:06:47Z"
         },
@@ -2479,7 +2479,7 @@
         }
     },
     "https://www.youtube.com/watch?v=tHxebA-jOSo": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-04-20T10:15:02Z"
         },
@@ -2490,7 +2490,7 @@
         }
     },
     "https://www.youtube.com/channel/UCxbWGz6h6KNQsi2ughRUV2Q": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "youtube": {
             "last_upload": "2026-11-19T10:53:23Z"
         },
@@ -2501,7 +2501,7 @@
         }
     },
     "https://www.youtube.com/playlist?list=PLtaXuX0nEZk9eL59JGE3ny-_GAU-z5X5D": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "youtube": {
             "last_upload": "2017-01-31T13:09:08Z"
         },
@@ -2512,7 +2512,7 @@
         }
     },
     "https://www.youtube.com/channel/UCRFDWo7jTlrpEsJxzc7WyPw": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "youtube": {
             "last_upload": "2018-09-06T09:51:02Z"
         },
@@ -2523,9 +2523,9 @@
         }
     },
     "https://github.com/magento-notes/magento2-exam-notes": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 697,
+            "stars": 696,
             "last_commit": "2021-08-15T09:48:29Z",
             "last_release": null,
             "archived": false,
@@ -2538,7 +2538,7 @@
         }
     },
     "https://github.com/magento-notes/magento2-cloud-developer-notes": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 84,
             "last_commit": "2019-04-10T16:56:01Z",
@@ -2553,7 +2553,7 @@
         }
     },
     "https://github.com/roma-glushko/magento2-dev-plus-exam": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 76,
             "last_commit": "2019-11-23T20:41:40Z",
@@ -2568,7 +2568,7 @@
         }
     },
     "https://github.com/fisheye-academy/m2cpfed-training": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 113,
             "last_commit": "2020-09-30T18:51:53Z",
@@ -2583,7 +2583,7 @@
         }
     },
     "https://www.yireo.com/training": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-06-01T03:03:21Z"
         },
@@ -2594,10 +2594,10 @@
         }
     },
     "https://www.magedispatch.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "blog": {
             "feed_url": "https://www.magedispatch.com/feed/atom",
-            "last_post": "2026-12-11T09:00:00Z"
+            "last_post": "2026-12-18T09:00:00Z"
         },
         "signals": {
             "actively_maintained": true,
@@ -2606,7 +2606,7 @@
         }
     },
     "https://www.maxpronko.com/the-devletter/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "blog": {
             "feed_url": "https://www.maxpronko.com/feed/",
             "last_post": "2026-05-12T10:29:07Z"
@@ -2618,7 +2618,7 @@
         }
     },
     "https://m.academy/newsletter/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "blog": {
             "feed_url": "https://m.academy/feed",
             "last_post": "2026-10-22T00:00:00Z"
@@ -2630,7 +2630,7 @@
         }
     },
     "https://mailchi.mp/6a498018d9ef/mageres": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-07-06T03:01:27Z"
         },
@@ -2641,7 +2641,7 @@
         }
     },
     "http://devdocs.magento.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-04-20T10:15:02Z"
         },
@@ -2652,10 +2652,10 @@
         }
     },
     "https://github.com/magento/magento2": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 12250,
-            "last_commit": "2026-12-11T17:05:33Z",
+            "stars": 12249,
+            "last_commit": "2026-12-17T15:54:24Z",
             "last_release": "2026-10-13T14:01:47Z",
             "archived": false,
             "fork": false
@@ -2667,7 +2667,7 @@
         }
     },
     "https://github.com/magento/data-migration-tool": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 339,
             "last_commit": "2025-06-03T16:09:29Z",
@@ -2682,7 +2682,7 @@
         }
     },
     "https://github.com/magento/magento-coding-standard": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 376,
             "last_commit": "2026-11-18T07:01:16Z",
@@ -2697,7 +2697,7 @@
         }
     },
     "https://github.com/magento/architecture": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 278,
             "last_commit": "2025-01-21T19:23:53Z",
@@ -2712,7 +2712,7 @@
         }
     },
     "https://github.com/aleron75/mageres": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 1020,
             "last_commit": "2026-11-30T20:26:42Z",
@@ -2727,9 +2727,9 @@
         }
     },
     "https://github.com/ziadoz/awesome-php": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 32828,
+            "stars": 32833,
             "last_commit": "2026-10-30T20:46:41Z",
             "last_release": null,
             "archived": false,
@@ -2742,7 +2742,7 @@
         }
     },
     "https://github.com/sunel/awesome-magento": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 89,
             "last_commit": "2021-07-06T07:20:20Z",
@@ -2757,7 +2757,7 @@
         }
     },
     "https://github.com/MagePsycho/awesome-magento-ai": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 19,
             "last_commit": "2026-11-10T11:13:01Z",
@@ -2772,7 +2772,7 @@
         }
     },
     "http://magento.stackexchange.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-04-20T10:15:02Z"
         },
@@ -2783,11 +2783,11 @@
         }
     },
     "https://github.com/mage-os/mageos-magento2": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 333,
-            "last_commit": "2026-12-14T00:14:48Z",
-            "last_release": "2026-12-11T01:41:12Z",
+            "stars": 335,
+            "last_commit": "2026-12-17T20:17:14Z",
+            "last_release": "2026-12-16T01:14:35Z",
             "archived": false,
             "fork": false
         },
@@ -2798,7 +2798,7 @@
         }
     },
     "https://magetalk.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "podcast": {
             "feed_url": "https://magetalk.com/feed",
             "last_episode": null
@@ -2810,10 +2810,10 @@
         }
     },
     "https://talk-commerce.com/podcasts/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "podcast": {
             "feed_url": "https://talk-commerce.com/feed",
-            "last_episode": "2026-12-11T18:18:40Z"
+            "last_episode": "2026-12-15T21:02:05Z"
         },
         "signals": {
             "actively_maintained": true,
@@ -2822,7 +2822,7 @@
         }
     },
     "https://jetrails.com/podcast/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "podcast": {
             "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKeHrJ2U0aKdZJdwLqnv1Gg",
             "last_episode": "2026-11-30T23:45:00Z"
@@ -2834,11 +2834,11 @@
         }
     },
     "https://github.com/netz98/n98-magerun2": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 926,
-            "last_commit": "2026-12-12T13:52:11Z",
-            "last_release": "2026-12-02T13:15:09Z",
+            "last_commit": "2026-12-18T13:26:55Z",
+            "last_release": "2026-12-18T13:20:13Z",
             "archived": false,
             "fork": false
         },
@@ -2849,10 +2849,10 @@
         }
     },
     "https://github.com/run-as-root/magento2-message-queue-retry": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 66,
-            "last_commit": "2026-12-13T21:39:49Z",
+            "last_commit": "2026-12-14T11:55:42Z",
             "last_release": "2026-11-30T09:08:09Z",
             "archived": false,
             "fork": false
@@ -2864,11 +2864,11 @@
         }
     },
     "https://github.com/OpenForgeProject/mageforge": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 27,
-            "last_commit": "2026-12-13T10:32:21Z",
-            "last_release": "2026-12-09T14:02:03Z",
+            "last_commit": "2026-12-20T10:32:30Z",
+            "last_release": "2026-12-17T14:13:36Z",
             "archived": false,
             "fork": false
         },
@@ -2879,7 +2879,7 @@
         }
     },
     "https://github.com/DavidLambauer/Alfred-Workflow-Magento-2-DevDocs-Search": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 10,
             "last_commit": "2016-11-19T18:36:53Z",
@@ -2894,7 +2894,7 @@
         }
     },
     "https://www.tableratesgenerator.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-04-20T10:15:02Z"
         },
@@ -2905,7 +2905,7 @@
         }
     },
     "https://github.com/astorm/pestle": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 529,
             "last_commit": "2023-04-19T19:18:27Z",
@@ -2920,7 +2920,7 @@
         }
     },
     "https://mage2gen.com/": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-04-20T10:15:02Z"
         },
@@ -2931,7 +2931,7 @@
         }
     },
     "https://github.com/magespecialist/mage-chrome-toolbar": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 335,
             "last_commit": "2024-04-22T16:30:32Z",
@@ -2946,7 +2946,7 @@
         }
     },
     "https://github.com/magespecialist/m2-MSP_DevTools": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 221,
             "last_commit": "2024-06-20T07:52:12Z",
@@ -2961,7 +2961,7 @@
         }
     },
     "https://github.com/aliuosio/magento2docker": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 5,
             "last_commit": "2025-03-31T12:04:18Z",
@@ -2976,11 +2976,11 @@
         }
     },
     "https://github.com/markshust/docker-magento": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 2866,
-            "last_commit": "2026-12-02T14:06:55Z",
-            "last_release": "2026-12-01T17:41:00Z",
+            "stars": 2865,
+            "last_commit": "2026-12-19T13:51:38Z",
+            "last_release": "2026-12-19T13:51:39Z",
             "archived": false,
             "fork": false
         },
@@ -2991,9 +2991,9 @@
         }
     },
     "https://github.com/wardenenv/warden": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 479,
+            "stars": 481,
             "last_commit": "2026-09-29T20:37:50Z",
             "last_release": "2026-04-14T13:58:07Z",
             "archived": false,
@@ -3006,10 +3006,10 @@
         }
     },
     "https://github.com/ddev/ddev": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 3979,
-            "last_commit": "2026-12-14T01:48:36Z",
+            "stars": 3992,
+            "last_commit": "2026-12-20T06:19:04Z",
             "last_release": "2026-11-20T20:08:00Z",
             "archived": false,
             "fork": false
@@ -3021,9 +3021,9 @@
         }
     },
     "https://github.com/AmpersandHQ/ampersand-magento2-upgrade-patch-helper": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 334,
+            "stars": 335,
             "last_commit": "2024-11-11T08:33:25Z",
             "last_release": "2024-11-11T08:33:26Z",
             "archived": false,
@@ -3036,7 +3036,7 @@
         }
     },
     "https://github.com/magento/magento2-phpstorm-plugin": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 474,
             "last_commit": "2026-12-05T08:01:18Z",
@@ -3051,10 +3051,10 @@
         }
     },
     "https://github.com/nunomaduro/phpinsights": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
-            "stars": 5651,
-            "last_commit": "2026-12-08T11:04:35Z",
+            "stars": 5652,
+            "last_commit": "2026-12-15T11:04:04Z",
             "last_release": "2026-11-07T04:14:49Z",
             "archived": false,
             "fork": false
@@ -3066,7 +3066,7 @@
         }
     },
     "https://github.com/roma-glushko/tango": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 113,
             "last_commit": "2026-02-24T22:36:07Z",
@@ -3081,7 +3081,7 @@
         }
     },
     "https://github.com/elgentos/masquerade": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 230,
             "last_commit": "2023-10-19T12:17:24Z",
@@ -3096,7 +3096,7 @@
         }
     },
     "https://chrome.google.com/webstore/detail/magento-2-composer-patche/gfndadbceejgfjahpfaijcacnmdloiad": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-04-20T10:15:02Z"
         },
@@ -3107,7 +3107,7 @@
         }
     },
     "https://github.com/opengento/magento2-downgrade-ee-ce": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 90,
             "last_commit": "2026-11-09T17:32:25Z",
@@ -3122,10 +3122,10 @@
         }
     },
     "https://github.com/jellesiderius/mage-db-sync": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 86,
-            "last_commit": "2026-12-02T15:23:43Z",
+            "last_commit": "2026-12-16T03:06:13Z",
             "last_release": "2026-12-02T15:30:20Z",
             "archived": false,
             "fork": false
@@ -3137,7 +3137,7 @@
         }
     },
     "https://github.com/subodha/magento-2-gulp": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 73,
             "last_commit": "2021-05-10T03:42:13Z",
@@ -3152,11 +3152,11 @@
         }
     },
     "https://github.com/baldwin-agency/magento2-module-url-data-integrity-checker": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 281,
-            "last_commit": "2026-11-30T19:39:35Z",
-            "last_release": "2026-04-14T16:28:58Z",
+            "last_commit": "2026-12-20T11:39:33Z",
+            "last_release": "2026-12-20T11:39:34Z",
             "archived": false,
             "fork": false
         },
@@ -3167,7 +3167,7 @@
         }
     },
     "https://github.com/clickAndMortar/mage-wizard": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 21,
             "last_commit": "2024-05-17T08:57:25Z",
@@ -3182,11 +3182,11 @@
         }
     },
     "https://github.com/GrimLink/mage": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 27,
-            "last_commit": "2026-11-24T11:35:28Z",
-            "last_release": "2026-11-24T11:00:10Z",
+            "last_commit": "2026-12-14T12:22:08Z",
+            "last_release": "2026-12-14T12:22:08Z",
             "archived": false,
             "fork": false
         },
@@ -3197,7 +3197,7 @@
         }
     },
     "https://marketplace.visualstudio.com/items?itemName=MathiasElle.magento-log-viewer": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-04-20T10:15:02Z"
         },
@@ -3208,7 +3208,7 @@
         }
     },
     "https://magento.watch": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "liveness": {
             "link_status_since": "2026-09-21T02:08:11Z"
         },
@@ -3219,11 +3219,11 @@
         }
     },
     "https://github.com/faradey/madock": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 42,
-            "last_commit": "2026-12-13T15:24:49Z",
-            "last_release": "2026-12-07T14:24:34Z",
+            "last_commit": "2026-12-19T20:34:56Z",
+            "last_release": "2026-12-19T18:46:47Z",
             "archived": false,
             "fork": false
         },
@@ -3234,10 +3234,10 @@
         }
     },
     "https://github.com/graycoreio/magento2-devcontainer": {
-        "last_checked": "2026-12-14T02:03:14Z",
+        "last_checked": "2026-12-21T02:02:33Z",
         "github": {
             "stars": 18,
-            "last_commit": "2026-12-08T19:18:48Z",
+            "last_commit": "2026-12-15T19:13:41Z",
             "last_release": "2026-11-27T20:22:41Z",
             "archived": false,
             "fork": false
