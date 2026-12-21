@@ -384,5 +384,13 @@
         "full_name": "hattabgroup/qa-impact",
         "description": "Turns Git changes into evidence-backed regression checklists for Magento 2",
         "stars": 10
+    },
+    "https://github.com/morriskartik/gaea-2-professional": {
+        "status": "pending",
+        "suggested_yaml": "extensions/_triage.yml",
+        "discovered_at": "2026-12-21T06:15:58Z",
+        "full_name": "morriskartik/gaea-2-professional",
+        "description": "Generates procedural terrains with erosion, rivers and biome maps for worldbuilding in the Windows app Gaea 2 Professional.",
+        "stars": 389
     }
 }
