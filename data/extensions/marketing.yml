@@ -43,3 +43,8 @@
   description: Send transactional emails through a custom SMTP server, with an email log.
   type: github_repo
   added: "2026-12-01"
+- name: Plandalf Checkout
+  url: https://github.com/plandalf/plandalf-magento
+  description: Widgets that add a Plandalf buy button, checkout or countdown timer to CMS content, separate from the Magento cart and orders.
+  type: github_repo
+  added: "2026-12-23"
