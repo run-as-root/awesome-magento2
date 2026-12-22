@@ -53,3 +53,13 @@
   description: Go-based local development orchestrator with Docker stacks, local HTTPS and first-class Magento support.
   type: github_repo
   added: "2026-12-01"
+- name: Cron Watchdog
+  url: https://github.com/mcsventures/magento2-cron-watchdog
+  description: Detects stopped cron, stuck jobs and cron_schedule pile-ups; admin notice, one email per incident and a CLI check for monitoring.
+  type: github_repo
+  added: "2026-12-17"
+- name: Store Health Check
+  url: https://github.com/mcsventures/magento2-store-health-check
+  description: 14 read-only checks (cron, indexers, cache, deploy mode, admin security, table sizes) with an admin report and JSON CLI output.
+  type: github_repo
+  added: "2026-12-17"

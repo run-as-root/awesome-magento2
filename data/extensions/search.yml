@@ -28,3 +28,8 @@
   description: Open-source Typesense search integration for Magento 2 and Mage-OS. Instant search, autocomplete, faceted filtering, visual category merchandising, query merchandising, and zero-downtime reindexing — all Hyva-native and CSP-compatible.
   type: github_repo
   added: "2026-07-28"
+- name: Layered Nav Noindex
+  url: https://github.com/mcsventures/magento2-layered-nav-noindex
+  description: Sets NOINDEX on filtered and sorted category URLs and search results while pagination stays indexable. Full page cache safe.
+  type: github_repo
+  added: "2026-12-17"
