@@ -143,3 +143,8 @@
   description: Devcontainer for Magento 2 development.
   type: github_repo
   added: "2026-06-24"
+- name: EveryHost Claude Code skills
+  url: https://github.com/everyhost/claude-skills
+  description: Read-only Magento 2, Adobe Commerce and Mage-OS audits for Claude Code. Store Doctor checks a shop's project code and Shop Window checks the live shop from its public web address.
+  type: github_repo
+  added: "2026-12-23"
