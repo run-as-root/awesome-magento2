@@ -3,6 +3,11 @@
   description: Deep Magento 2 technical writeups.
   type: blog
   added: "2018-01-01"
+- name: brocode by Benjamin Rosenberger
+  url: https://brocode.at/blog/
+  description: Magento 2 performance, REST integration and security write-ups, tested on current releases.
+  type: blog
+  added: "2026-12-28"
 - name: Fabian Schmengler
   url: https://www.schmengler-se.de/
   description: Personal blog covering Magento 2 architecture and process.
