@@ -22,6 +22,11 @@
   description: "Formerly Vue Storefront — headless frontend framework."
   type: github_repo
   added: "2018-01-01"
+- name: Daffodil
+  url: https://github.com/graycoreio/daffodil
+  description: "Build complex Ecommerce store frontends and connect to any backend. Angular library with a GraphQL driver for Magento, Adobe Commerce and Mage-OS."
+  type: github_repo
+  added: "2026-12-28"
 - name: ScandiPWA
   url: https://github.com/scandipwa/scandipwa
   description: "React/Redux PWA theme for Magento 2.3+."
