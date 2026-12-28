@@ -143,3 +143,8 @@
   description: Devcontainer for Magento 2 development.
   type: github_repo
   added: "2026-06-24"
+- name: Agento Commerce
+  url: https://agentocommerce.com/platforms/magento
+  description: Read-only AI co-pilot and MCP server for Magento and Adobe Commerce stores. Answers questions about sales, stock, site health and store code from Claude or other MCP clients.
+  type: vendor_site
+  added: "2026-12-22"
