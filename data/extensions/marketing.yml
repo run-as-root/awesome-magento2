@@ -43,3 +43,8 @@
   description: Send transactional emails through a custom SMTP server, with an email log.
   type: github_repo
   added: "2026-12-01"
+- name: Ordo
+  url: https://github.com/michalper/ordo
+  description: Marketing automation inside the Magento admin, with a visual campaign builder, abandoned cart emails, reorder reminders, credit limits, order approval, SMS, WhatsApp and Web Push.
+  type: github_repo
+  added: "2026-12-31"
