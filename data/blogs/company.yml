@@ -53,3 +53,8 @@
   description: OneStepCheckout's Magento blog.
   type: blog
   added: "2019-01-01"
+- name: X2Y
+  url: https://x2y.dev/blog
+  description: Agency blog on Adobe Commerce and Magento payments, upgrades, and ERP integration.
+  type: blog
+  added: "2027-01-01"
