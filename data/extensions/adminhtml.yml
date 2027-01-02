@@ -113,3 +113,8 @@
   description: AI admin assistant that answers questions about the store and changes settings after confirmation.
   type: github_repo
   added: "2026-12-01"
+- name: KramKit URL Rewrite Repair
+  url: https://github.com/kramkit/module-url-rewrite-repair
+  description: Review missing product, category and CMS URL rewrites in Admin and restore selected routes.
+  type: github_repo
+  added: "2027-01-02"
